@@ -55,9 +55,7 @@
           allowBroken = true;
           allowBrokenPredicate = _pkg: true;
           allowInsecure = true;
-          allowInsecurePredicate = _pkg: true;
-          permittedInsecurePackages = [
-          ];
+          permittedInsecurePackages = _pkg: true;
         };
       };
       systemd.user.services.pipewire = {
