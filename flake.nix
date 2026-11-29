@@ -1,6 +1,9 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    # Pinned past the deno 2.9.8 revert: nixos-26.05 still points at the
+    # broken commit, while this release-26.05 revision has deno 2.8.3.
+    nixpkgs.url = "github:NixOS/nixpkgs/0732118be1a711f9188b85151bf9e5e0428b6171";
+    #nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     #nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
     multiverse.url = "github:fzakaria/nixpkgs-multiverse";
     # NEW! Multiverse replaces Unstable and Master and technically every older version as well!

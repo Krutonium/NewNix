@@ -55,7 +55,9 @@
           allowBroken = true;
           allowBrokenPredicate = _pkg: true;
           allowInsecure = true;
-          permittedInsecurePackages = _pkg: true;
+          permittedInsecurePackages = [
+            "intel-media-sdk-23.2.2"
+          ];
         };
       };
       systemd.user.services.pipewire = {
