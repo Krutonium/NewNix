@@ -70,7 +70,7 @@
           pkgs.powerline-fonts
           #pkgs.trash-cli
           pkgs.unzip
-          pkgs.yt-dlp
+          mv.tip.yt-dlp
           pkgs.atuin
           #mv.tip.ollama
 
