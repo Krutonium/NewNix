@@ -32,7 +32,8 @@
       root
       sops
       matrix
-      InternetRadio2Computercraft
+      # TODO: Re-Enable when yt-dlp is
+      #InternetRadio2Computercraft
       unifiedChatOverlay
       minecraftPortForwards
       minecraftServerData
