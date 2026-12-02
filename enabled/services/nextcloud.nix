@@ -51,5 +51,19 @@
         after = [ "postgresql.target" ];
         requires = [ "postgresql.target" ];
       };
+
+      # The Nextcloud module from multiverse sets CapabilityBoundingSet to only
+      # CAP_DAC_OVERRIDE for the php-fpm pool, assuming the phpfpm module already
+      # grants the rest. The phpfpm module in the pinned nixpkgs does not, so the
+      # pre-start chown of the credentials directory fails and php-fpm never
+      # starts. Supply the full set the module expects.
+      systemd.services.phpfpm-nextcloud.serviceConfig.CapabilityBoundingSet = [
+        "CAP_CHOWN"
+        "CAP_DAC_OVERRIDE"
+        "CAP_KILL"
+        "CAP_SETUID"
+        "CAP_SETGID"
+        "CAP_SETPCAP"
+      ];
     };
 }
