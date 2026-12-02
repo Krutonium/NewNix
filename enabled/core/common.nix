@@ -35,6 +35,7 @@
         dusklight
         hanabi
         pysaml2
+        arcmenu
       ];
       home-manager = {
         extraSpecialArgs = { inherit inputs mv; };
