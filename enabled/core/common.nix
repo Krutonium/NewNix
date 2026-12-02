@@ -30,13 +30,12 @@
       nixpkgs.overlays = with inputs.self.overlays; [
         inputs.nvidia-patch.overlays.default
         InternetRadio2Computercraft
-        intel-media-sdk
         hytale-launcher
         discord-canary-vulkan-patch
-        dolphin-emu-git
         dusklight
         hanabi
-        rutorrent
+        pysaml2
+        arcmenu
       ];
       home-manager = {
         extraSpecialArgs = { inherit inputs mv; };

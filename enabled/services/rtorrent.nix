@@ -23,9 +23,6 @@
 
       sys.nginxAuth.sites.${config.services.rutorrent.hostName} = [ "krutonium" ];
 
-      sops.secrets.autobrr_secret = {
-        mode = "0770";
-      };
       services = {
         rtorrent = {
           enable = true;
@@ -89,15 +86,6 @@
             "theme"
             "trafic"
           ];
-        };
-        autobrr = {
-          enable = false;
-          secretFile = config.sops.secrets.autobrr_secret.path;
-          settings = {
-            checkForUpdates = false;
-            host = "10.0.0.1";
-            port = 7474;
-          };
         };
         # FileDrop allows 5 MB per file; PHP's 2 MB default would reject it.
         phpfpm.pools.rutorrent.settings = {

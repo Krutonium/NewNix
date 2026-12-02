@@ -13,6 +13,10 @@
         polarity = osConfig.stylix.polarity;
         targets = {
           gtk.flatpakSupport.enable = false;
+          # Stylix only supports the qtct Qt platform, and its OpenCode target
+          # still writes tui.json, which OpenCode 2 ignores.
+          opencode.enable = false;
+          qt.enable = false;
         };
         opacity = {
           applications = 1.0;

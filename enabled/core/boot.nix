@@ -16,13 +16,6 @@
           timeout = 0;
 
         };
-        initrd.systemd = {
-          enable = true;
-          #services.plymouth-start = {
-          #  after = [ "systemd-modules-load.service" ];
-          #  requires = [ "systemd-modules-load.service" ];
-          #};
-        };
       };
       environment.systemPackages = [ pkgs.plymouth ];
       boot.plymouth = {

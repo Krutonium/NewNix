@@ -70,8 +70,7 @@
           pkgs.powerline-fonts
           #pkgs.trash-cli
           pkgs.unzip
-          # TODO: yt-dlp is probably fixed within a week
-          #mv.tip.yt-dlp
+          mv.tip.yt-dlp
           pkgs.atuin
           #mv.tip.ollama
 

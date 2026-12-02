@@ -1,14 +1,14 @@
 {
   inputs = {
     #nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     multiverse.url = "github:fzakaria/nixpkgs-multiverse";
     # NEW! Multiverse replaces Unstable and Master and technically every older version as well!
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-utils.url = "github:numtide/flake-utils"; # Purely used to deduplicate
     import-tree.url = "github:vic/import-tree";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nur = {
@@ -17,7 +17,8 @@
       inputs.flake-parts.follows = "flake-parts";
     };
     stylix = {
-      url = "github:nix-community/stylix/release-26.05";
+      #url = "github:nix-community/stylix/release-26.05";
+      url = "github:nix-community/stylix/master";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.nur.follows = "nur";
       inputs.flake-parts.follows = "flake-parts";
@@ -90,6 +91,7 @@
       url = "github:DanielTallon/nix-packages";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nixpkgs-arcmenu.url = "github:NixOS/nixpkgs/refs/pull/588459/head";
   };
   outputs =
     inputs:

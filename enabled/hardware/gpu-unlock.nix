@@ -85,11 +85,15 @@ let
       lib,
       stdenv,
       kernel,
+      kernelModuleMakeFlags,
     }:
     stdenv.mkDerivation {
       pname = "gpu-unlock";
       version = "${version}-${kernel.version}";
       src = inputs.gpu-unlock;
+
+      __structuredAttrs = true;
+      strictDeps = true;
 
       nativeBuildInputs = kernel.moduleBuildDependencies;
       hardeningDisable = [
@@ -99,22 +103,34 @@ let
 
       dontConfigure = true;
 
-      # Call kbuild directly with only what it needs. kernel.makeFlags is a
-      # grab-bag meant for building the kernel itself (O=, --eval=..., etc.)
-      # and breaks out-of-tree builds against the read-only dev output.
+      # Use kernelModuleMakeFlags, which carries the toolchain setup and
+      # nixpkgs' kmodigest-backed cmd_sign override. Without it the module is
+      # never signed and no .ko.cer is produced, which the kernel-module
+      # aggregator now requires. kernel.makeFlags is a different, kernel-only
+      # grab-bag (O=, --eval=..., etc.) that breaks out-of-tree builds.
+      makeFlags = kernelModuleMakeFlags ++ [
+        "KERNELRELEASE=${kernel.modDirVersion}"
+      ];
+      installFlags = [
+        "INSTALL_MOD_PATH=${placeholder "out"}"
+        "INSTALL_MOD_DIR=extra"
+      ];
+
       buildPhase = ''
         runHook preBuild
         make -C ${kernel.dev}/lib/modules/${kernel.modDirVersion}/build \
-          M=$PWD/kernel/gpu_unlock \
-          ARCH=${stdenv.hostPlatform.linuxArch} \
+          M=$(pwd)/kernel/gpu_unlock \
+          "''${makeFlags[@]}" \
           modules
         runHook postBuild
       '';
 
       installPhase = ''
         runHook preInstall
-        install -Dm644 kernel/gpu_unlock/gpu_unlock.ko \
-          -t $out/lib/modules/${kernel.modDirVersion}/extra
+        make -C ${kernel.dev}/lib/modules/${kernel.modDirVersion}/build \
+          M=$(pwd)/kernel/gpu_unlock \
+          "''${makeFlags[@]}" "''${installFlags[@]}" \
+          modules_install
         runHook postInstall
       '';
 
