@@ -9,7 +9,7 @@
       ...
     }:
     let
-      bottles = (pkgs.bottles.override { removeWarningPopup = true; });
+      bottles = (mv.tip.bottles.override { removeWarningPopup = true; });
       hytaleWrapped = pkgs.symlinkJoin {
         name = "hytale";
         paths = [ pkgs.hytale-launcher ];
