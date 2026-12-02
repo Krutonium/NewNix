@@ -47,6 +47,10 @@
             ];
             xkb-options = [ "terminate:ctrl_alt_bksp" ];
           };
+          "org/gnome/Console" = {
+            use-system-font = false;
+            custom-font = "Cascadia Mono 12";
+          };
           "org/gnome/desktop/interface" = {
             clock-format = "12h";
             clock-show-settings = true;
