@@ -372,6 +372,22 @@
         "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
       }
     },
+    "nixpkgs-arcmenu": {
+      "locked": {
+        "lastModified": 1794713598,
+        "narHash": "sha256-99IIjc2gVnj5JYpQVlYen+twa7ur7sv18n8HejFnf5w=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "e322e702bddf87be50b8a581f4340df015d6845e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/pull/588459/head",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-lib": {
       "locked": {
         "lastModified": 1795928076,
@@ -413,11 +429,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796242610,
-        "narHash": "sha256-Nli3/go7qp7tVVSjCslnrHd8dlAR2elFLAx9p7l8EHk=",
+        "lastModified": 1796252250,
+        "narHash": "sha256-hOYfEO7q9nua0bcX24s6srsTQdlyVwBgBW6gW4lPJd0=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "7059593d41d59235630f42a172b14ad04d8e5865",
+        "rev": "f915311e333fd9454ef46482ca86e51503eb0482",
         "type": "github"
       },
       "original": {
@@ -507,6 +523,7 @@
         "multiverse": "multiverse",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-arcmenu": "nixpkgs-arcmenu",
         "nur": "nur",
         "nvidia-patch": "nvidia-patch",
         "pinpam": "pinpam",
