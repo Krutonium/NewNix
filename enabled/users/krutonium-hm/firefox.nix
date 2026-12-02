@@ -28,6 +28,7 @@
             name = ext.addonId;
             value = {
               installation_mode = "force_installed";
+              install_url = "file://${ext}/share/mozilla/extensions/{ec8030f7-c20a-464f-9b0e-13a3a9e97384}/${ext.addonId}.xpi";
             };
           }) exts
         );
@@ -37,7 +38,6 @@
         ublock-origin
         clearurls
         augmented-steam
-        behind-the-overlay-revival
         betterttv
         darkreader
         consent-o-matic
@@ -49,7 +49,6 @@
         localcdn
         old-reddit-redirect
         auto-tab-discard
-        don-t-fuck-with-paste
         enhanced-github
         twitch-auto-points
       ];
@@ -101,12 +100,11 @@
             };
 
             settings = {
-              "extensions.autoDisableScopes" = false;
-              "extensions.startupScanScopes" = false;
+              "extensions.autoDisableScopes" = 0;
+              "extensions.startupScanScopes" = 0;
 
               "browser.download.lastDir" = "/home/krutonium/Downloads";
               "browser.nova.enabled" = true;
-              "extensions.pocket.enabled" = false;
               "browser.startup.homepage" = "about:newtab";
               "signon.rememberSignons" = false;
               "browser.newtabpage.activity-stream.feeds.section.topstories" = false;
@@ -117,6 +115,7 @@
               "browser.link.open_newwindow.restriction" = 0;
               "browser.tabs.groups.enabled" = false;
               "privacy.donottrackheader.enabled" = true;
+              "privacy.globalprivacycontrol.enabled" = true;
 
               "browser.tabs.groups.smart.enabled" = false;
               "browser.tabs.groups.smart.userEnabled" = false;
@@ -139,7 +138,7 @@
               "browser.ml.chat.page" = false;
               "browser.ml.chat.page.footerBadge" = false;
               "browser.ml.chat.page.menuBadge" = false;
-              "browser.mk.linkPreview.enable" = false;
+              "browser.mk.linkPreview.enabled" = false;
               "browser.ml.chat.sidebar" = false;
               "browser.ml.chat.onboard.config" = "fuck you";
               "browser.ml.checkForMemory" = false;
