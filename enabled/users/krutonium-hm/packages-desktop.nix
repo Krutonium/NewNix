@@ -78,8 +78,8 @@
           pkgs.fluffychat
           telegramPatched
           pkgs.signal-desktop
-          #pkgs.vesktop
-          mv.tip.legcord
+          mv.tip.vesktop
+          #mv.tip.legcord
         ];
 
         programs = {
