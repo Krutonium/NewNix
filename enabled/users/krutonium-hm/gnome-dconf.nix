@@ -146,6 +146,7 @@
             ];
             panel-icon-type = "none";
             custom-font = "Cascadia Mono 12";
+            use-system-font = false;
           };
           "org/gnome/settings-daemon/plugins/housekeeping" = {
             donation-reminder-enabled = false;
