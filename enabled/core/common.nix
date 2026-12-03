@@ -34,7 +34,6 @@
         discord-canary-vulkan-patch
         dusklight
         hanabi
-        pysaml2
         arcmenu
       ];
       home-manager = {
@@ -51,8 +50,11 @@
           allowUnfree = true;
           nvidia.acceptLicense = true;
           allowUnfreePredicate = _pkg: true;
-          allowBroken = true;
-          allowBrokenPredicate = _pkg: true;
+          # Do not globally mark broken packages as available: it made
+          # matrix-synapse build pysaml2 as a test input. Use targeted
+          # `problems.handlers.<pkg>.broken = "warn";` entries instead.
+          # allowBroken = true;
+          # allowBrokenPredicate = _pkg: true;
           allowInsecure = true;
           permittedInsecurePackages = [
             "intel-media-sdk-23.2.2"
