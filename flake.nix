@@ -17,8 +17,8 @@
       inputs.flake-parts.follows = "flake-parts";
     };
     stylix = {
-      #url = "github:nix-community/stylix/release-26.05";
-      url = "github:nix-community/stylix/master";
+      url = "github:nix-community/stylix/release-26.11";
+      #url = "github:nix-community/stylix/master";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.nur.follows = "nur";
       inputs.flake-parts.follows = "flake-parts";

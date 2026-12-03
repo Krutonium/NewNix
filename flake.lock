@@ -346,11 +346,11 @@
     "nixgl": {
       "flake": false,
       "locked": {
-        "lastModified": 1762090880,
-        "narHash": "sha256-fbRQzIGPkjZa83MowjbD2ALaJf9y6KMDdJBQMKFeY/8=",
+        "lastModified": 1793798159,
+        "narHash": "sha256-c263mBFrDLv2/sguzQeKL99aJ4PkCdcUzcAuA5Cpzjo=",
         "owner": "nix-community",
         "repo": "nixGL",
-        "rev": "b6105297e6f0cd041670c3e8628394d4ee247ed5",
+        "rev": "4306ae1d15adf3d386f1462b330d4f2648404711",
         "type": "github"
       },
       "original": {
@@ -429,11 +429,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796273780,
-        "narHash": "sha256-RZ8581X7m9ZLY9Hm5SKq22NZBUwRaMmkicBSLGDNxpg=",
+        "lastModified": 1796338964,
+        "narHash": "sha256-dM/scC96ssCdyVdzfmFh3nE6XAex6bdzeNbErIyj8bA=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "b7166d8f3cbcc869cbdea673a54122811f456d55",
+        "rev": "ccc57998d9f7018edfe16115fc8c2a4f6933283f",
         "type": "github"
       },
       "original": {
@@ -496,11 +496,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796219793,
-        "narHash": "sha256-w6z5zZRtXHMFz8kiqxAS1unKfmiSgcs3HxcC+SEdcv0=",
+        "lastModified": 1796339224,
+        "narHash": "sha256-meiKCrbiL3UGYlUg+tM6A3mZKyZmIK6uvsvNdEa8E/M=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "237d7bd90522a23b2eab48801cfc2f8f6c228001",
+        "rev": "ba7ad9cd0a9e2033035b171b4469d7c0649cd05a",
         "type": "github"
       },
       "original": {
@@ -585,11 +585,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795471345,
-        "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
+        "lastModified": 1796303628,
+        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
         "type": "github"
       },
       "original": {
@@ -631,7 +631,7 @@
       },
       "original": {
         "owner": "nix-community",
-        "ref": "master",
+        "ref": "release-26.11",
         "repo": "stylix",
         "type": "github"
       }
