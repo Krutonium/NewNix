@@ -1,7 +1,7 @@
 { ... }:
 {
   flake.nixosModules.attic =
-    { config, ... }:
+    { config, lib, ... }:
     let
       user = "atticd";
     in
@@ -23,6 +23,10 @@
       systemd.services.atticd = {
         after = [ "postgresql.service" ];
         requires = [ "postgresql.service" ];
+        serviceConfig = {
+          DynamicUser = lib.mkForce false;
+          PrivateUsers = lib.mkForce false;
+        };
       };
       services.atticd = {
         enable = true;
@@ -34,7 +38,7 @@
             "cache.krutonium.ca"
             "10.0.0.3"
           ];
-          database.url = "postgresql:///atticd?host=/run/postgresql";
+          database.url = "postgresql://atticd@localhost/atticd?host=/run/postgresql";
           api-endpoint = "https://cache.krutonium.ca/";
           storage = {
             type = "local";

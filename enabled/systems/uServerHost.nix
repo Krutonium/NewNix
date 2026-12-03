@@ -25,7 +25,7 @@
       satisfactory
       zswap
       overte-server
-      obs-relay
+      #obs-relay
       steam
       #moonshine
     ];
