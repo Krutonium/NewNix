@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-mkdir -p ~/.config/sops/age
-if [ ! -f ~/.config/sops/age/keys.txt ]; then
-  nix run nixpkgs#ssh-to-age -- \
-    -private-key \
-    -i ~/.ssh/id_ed25519 \
-    -o ~/.config/sops/age/keys.txt
+export SOPS_AGE_KEY_FILE="$HOME/.ssh/sopsKey.txt"
+
+if [ ! -f "$SOPS_AGE_KEY_FILE" ]; then
+  echo "Missing $SOPS_AGE_KEY_FILE (create it with: age-keygen -pq -o $SOPS_AGE_KEY_FILE)" >&2
+  exit 1
 fi
-sops ./secrets.yaml
+
+sops "$@"

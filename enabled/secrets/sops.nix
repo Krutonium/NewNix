@@ -6,10 +6,10 @@
       sops = {
         defaultSopsFile = ./secrets.yaml;
         defaultSopsFormat = "yaml";
-        age.sshKeyPaths = [
-          "/home/krutonium/.ssh/id_ed25519"
-          "/etc/ssh/ssh_host_ed25519_key"
-        ];
+        age = {
+          keyFile = "/home/krutonium/.ssh/sopsKey.txt";
+          sshKeyPaths = [ ];
+        };
         secrets = {
           github_token = {
             owner = "krutonium";
