@@ -1,5 +1,5 @@
 # modules/nixos/hostKeys.nix
-{ lib, ... }:
+{ ... }:
 {
   flake.nixosModules.hostKeys =
     { lib, config, ... }:
