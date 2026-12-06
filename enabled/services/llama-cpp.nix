@@ -6,7 +6,7 @@
   flake.nixosModules.llama-cpp = { pkgs, ... }: {
     nixpkgs.overlays = [ self.overlays.cuda12 ];
     nixpkgs.config.cudaCapabilities = [ "6.1" ];
-
+    networking.firewall.allowedTCPPorts = [ 8070 ];
     services.llama-cpp = {
       enable = true;
       package = pkgs.llama-cpp.override { cudaSupport = true; };
