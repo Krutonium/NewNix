@@ -1,13 +1,15 @@
-{ ... }: {
+{ self, ... }: {
+  flake.overlays.cuda12 = final: prev: {
+    cudaPackages = final.cudaPackages_12;
+  };
+
   flake.nixosModules.llama-cpp = { pkgs, ... }: {
+    nixpkgs.overlays = [ self.overlays.cuda12 ];
     nixpkgs.config.cudaCapabilities = [ "6.1" ];
 
     services.llama-cpp = {
       enable = true;
-      package = pkgs.llama-cpp.override {
-        cudaSupport = true;
-        cudaPackages = pkgs.cudaPackages_12;
-      };
+      package = pkgs.llama-cpp.override { cudaSupport = true; };
 
       settings = {
         host = "0.0.0.0";
@@ -34,7 +36,6 @@
       };
     };
 
-    # Keep Minecraft's tick thread from being starved by expert layers running on CPU
     systemd.services.llama-cpp.serviceConfig = {
       Nice = 10;
       CPUWeight = 20;
