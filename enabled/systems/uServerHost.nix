@@ -21,6 +21,7 @@
       palworld
       root
       #ollama_host
+      llama-cpp
       attic
       satisfactory
       zswap
