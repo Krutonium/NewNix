@@ -24,10 +24,10 @@
         cache-type-k = "q8_0";
         cache-type-v = "q8_0";
         flash-attn = "on";
-        threads = 4;
+        threads = 8;
 
         jinja = true;
-        reasoning = "off";
+        reasoning = "on";
         temp = 0.7;
         top-p = 0.8;
         top-k = 20;
