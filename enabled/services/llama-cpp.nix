@@ -13,7 +13,7 @@
 
       settings = {
         host = "0.0.0.0";
-        port = 8080;
+        port = 8070;
         model = "/var/lib/llama-models/Qwen3.6-35B-A3B-UD-IQ4_XS.gguf";
         mmproj = "/var/lib/llama-models/mmproj-F16.gguf";
         no-mmproj-offload = true;
