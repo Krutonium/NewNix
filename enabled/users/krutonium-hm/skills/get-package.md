@@ -104,6 +104,21 @@ work on that project without repeating the incantation:
 Outside of that devShell-authoring/editing context, keep using
 `nix shell nixpkgs#<pkg> --command <cmd>` per invocation.
 
+When a project's `flake.nix` already has a devShell defined (and you're working
+inside that project), use **`nix develop`** (or `nix develop .#<attr>` for a
+non-default one) to enter it. This is the idiomatic way to get a full dev
+environment — all packages, hooks, and shellInit scripts from the devShell —
+without manually composing a `nix shell` command or editing anything:
+
+```
+cd /path/to/project
+nix develop          # enters default devShell
+nix develop .#mydev  # enters a named devShell attribute
+```
+
+This is equivalent to sourcing the devShell's environment script, but it works
+even when you don't have `direnv` or other shell integration set up.
+
 ## Environment notes
 
 - `nixpkgs#<pkg>` resolves through the flake registry, which usually tracks
