@@ -258,6 +258,15 @@
             "subvol=attic"
           ];
         };
+        "/var/lib/llama-models" = {
+          device = btrfsDisk;
+          fsType = "btrfs";
+          options = [
+            "noatime"
+            "compress=zstd:15"
+            "subvol=llama-models"
+          ];
+        };
       };
     };
 }
