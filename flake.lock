@@ -403,6 +403,23 @@
         "type": "github"
       }
     },
+    "nixpkgs-llama-cpp": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796375107,
+        "narHash": "sha256-/tp3dOZZxGEF7tgNz5a4xQffWGTC7h08P2ueOb7b1t4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "4e8fb7ec6c3a95ccc65b25cf193af99e23d96366",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "pull/597429/head",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1796087880,
@@ -524,6 +541,7 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-arcmenu": "nixpkgs-arcmenu",
+        "nixpkgs-llama-cpp": "nixpkgs-llama-cpp",
         "nur": "nur",
         "nvidia-patch": "nvidia-patch",
         "pinpam": "pinpam",

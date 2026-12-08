@@ -1,10 +1,14 @@
-{ self, ... }: {
+{ self, inputs, ... }: {
   flake.overlays.cuda12 = final: prev: {
     cudaPackages = final.cudaPackages_12;
   };
+  flake.overlays.llama-cpp-new = final: prev: {
+    llama-cpp = final.callPackage
+      "${inputs.nixpkgs-llama-cpp}/pkgs/by-name/ll/llama-cpp/package.nix" { };
+  };
 
-  flake.nixosModules.llama-cpp = { pkgs, ... }: {
-    nixpkgs.overlays = [ self.overlays.cuda12 ];
+  flake.nixosModules.llama-cpp = { pkgs, mv, ... }: {
+    nixpkgs.overlays = [ self.overlays.cuda12 self.overlays.llama-cpp-new ];
     nixpkgs.config.cudaCapabilities = [ "6.1" ];
     networking.firewall.allowedTCPPorts = [ 8070 ];
     services.llama-cpp = {
@@ -14,8 +18,8 @@
       settings = {
         host = "0.0.0.0";
         port = 8070;
-        model = "/var/lib/llama-models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf";
-        mmproj = "/var/lib/llama-models/UD-IQ4_XS/mmproj-F16.gguf";
+        model = "/var/lib/llama-models/Qwen3.6-35B-A3B-UD-IQ4_XS.gguf";
+        mmproj = "/var/lib/llama-models/mmproj-F16.gguf";
         no-mmproj-offload = true;
 
         n-gpu-layers = 99;

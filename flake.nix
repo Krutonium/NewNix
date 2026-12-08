@@ -91,7 +91,8 @@
       url = "github:DanielTallon/nix-packages";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixpkgs-arcmenu.url = "github:NixOS/nixpkgs/refs/pull/588459/head";
+    nixpkgs-arcmenu = { url = "github:NixOS/nixpkgs/refs/pull/588459/head"; flake = false; };
+    nixpkgs-llama-cpp = { url = "github:NixOS/nixpkgs/pull/597429/head"; flake = false; };
   };
   outputs =
     inputs:
