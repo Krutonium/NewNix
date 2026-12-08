@@ -8,7 +8,7 @@
   };
 
   flake.nixosModules.llama-cpp = { pkgs, mv, ... }: {
-    nixpkgs.overlays = [ self.overlays.cuda12 self.overlays.llama-cpp-new ];
+    nixpkgs.overlays = [ self.overlays.cuda12 ]; #self.overlays.llama-cpp-new ];
     nixpkgs.config.cudaCapabilities = [ "6.1" ];
     networking.firewall.allowedTCPPorts = [ 8070 ];
     services.llama-cpp = {
