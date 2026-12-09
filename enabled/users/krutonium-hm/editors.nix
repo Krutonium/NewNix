@@ -36,8 +36,8 @@
           # Editors
           #zed-editor
 
-          mv.tip.jetbrains.rider
-          mv.tip.jetbrains.idea
+          mv.tip.rider
+          mv.tip.intellij-idea
         ];
 
         programs.zed-editor = {
