@@ -95,7 +95,7 @@
                   definedAliases = [ "@ks" ];
                 };
               };
-              default = "KruSearch";
+              default = "ddg";
               force = true;
             };
 
