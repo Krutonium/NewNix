@@ -372,23 +372,6 @@
         "url": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst"
       }
     },
-    "nixpkgs-arcmenu": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794713598,
-        "narHash": "sha256-99IIjc2gVnj5JYpQVlYen+twa7ur7sv18n8HejFnf5w=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "e322e702bddf87be50b8a581f4340df015d6845e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "refs/pull/588459/head",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-lib": {
       "locked": {
         "lastModified": 1795928076,
@@ -401,23 +384,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-llama-cpp": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1796375107,
-        "narHash": "sha256-/tp3dOZZxGEF7tgNz5a4xQffWGTC7h08P2ueOb7b1t4=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "4e8fb7ec6c3a95ccc65b25cf193af99e23d96366",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "pull/597429/head",
-        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -541,8 +507,6 @@
         "multiverse": "multiverse",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-arcmenu": "nixpkgs-arcmenu",
-        "nixpkgs-llama-cpp": "nixpkgs-llama-cpp",
         "nur": "nur",
         "nvidia-patch": "nvidia-patch",
         "pinpam": "pinpam",
