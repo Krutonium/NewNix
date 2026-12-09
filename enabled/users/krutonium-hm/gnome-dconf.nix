@@ -15,8 +15,8 @@
         dash-to-panel
         ddterm
         status-tray
-        #mv.tip.gnomeExtensions.arcmenu
-        arcmenu
+        mv.tip.gnomeExtensions.arcmenu
+        #arcmenu
         no-overview
         gtile
         brightness-control-using-ddcutil
