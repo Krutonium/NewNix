@@ -24,8 +24,11 @@
         hostKeys
         firefoxNvidiaOffload
       ];
-      boot.kernel.sysctl = {
-        "fs.inotify.max_user_watches" = 1048576;
+      boot = {
+        kernel.sysctl = {
+          "fs.inotify.max_user_watches" = 1048576;
+        };
+        tmp.cleanOnBoot = true;
       };
       nixpkgs.overlays = with inputs.self.overlays; [
         inputs.nvidia-patch.overlays.default
