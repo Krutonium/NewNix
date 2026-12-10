@@ -1,7 +1,7 @@
 { inputs, ... }:
 {
   flake.nixosModules.nix-settings =
-    { config, lib, ... }:
+    { config, lib, pkgs, ... }:
     {
       virtualisation.vmVariant = {
         virtualisation.forwardPorts = [
