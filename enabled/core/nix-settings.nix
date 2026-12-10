@@ -15,6 +15,7 @@
         systemd.services.nix-gc.enable = lib.mkForce false;
       };
       nix = {
+        package = pkgs.lixPackageSets.stable.lix;
         settings = {
           require-sigs = false;
           auto-optimise-store = true;
