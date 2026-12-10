@@ -121,6 +121,14 @@
             NaturalScroll=true
           '';
         };
+        xdg.configFile."kxkbrc" = {
+          force = true;
+          text = ''
+            [Layout]
+            Options=fkeys:basic_13-24
+            ResetOldOptions=true
+          '';
+        };
 
         # GTK apps don't follow KDE's titlebar button setting; configure them explicitly.
         gtk = {
