@@ -82,7 +82,7 @@
           pkgs.ffmpeg-full
           pkgs.vlc
           pkgs.plezy
-          pkgs.youtube-music
+          pkgs.pear-desktop
           #pkgs.deluge
           pkgs.nextcloud-client
 
