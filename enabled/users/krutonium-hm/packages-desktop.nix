@@ -38,7 +38,7 @@
         });
     in
     {
-      config = lib.mkIf (osConfig.services.desktopManager.gnome.enable == true) {
+      config = lib.mkIf osConfig.sys.desktop.desktop {
         home.packages = [
           # Games
           mv.tip.eden

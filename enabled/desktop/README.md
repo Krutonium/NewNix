@@ -1,8 +1,10 @@
 # Desktop
 
-Desktop environment configuration. Currently sets up GNOME base configuration; most user customization is handled via Home Manager.
+Desktop environment configuration. GNOME and KDE Plasma (with SDDM) modules are available; most user customization is handled via Home Manager.
 
 ## Files
 
-- `gnome.nix` - GNOME desktop environment setup
-- `labwc.nix` - LabWC (Wayland compositor) setup/config
+- `desktop-option.nix` - Defines `sys.desktop.desktop`, a shared flag indicating a desktop environment is installed
+- `gnome.nix` - GNOME desktop environment setup (GDM)
+- `kde.nix` - KDE Plasma 6 desktop environment setup (SDDM)
+- `labwc.nix` - LabWC (Wayland compositor) setup/config (SDDM)

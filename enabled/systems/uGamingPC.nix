@@ -12,7 +12,8 @@
       boot
       common
       #clamav
-      gnome
+      kde
+      #gnome
       #labwc
       uGamingPCModule
       stylix

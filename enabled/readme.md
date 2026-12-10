@@ -15,7 +15,7 @@ This contains all the assets, things like fonts, wallpapers, etc.
 This contains the configuration for Audio - At the time of writing, it's just pipewire with some overrides to fix some issues, and add noice cancelling.
 
 ### /desktop
-This contains the configuration for the desktop environment - At this time, Gnome. It only contains the base configuration though, as actual customization is handled by the user via home manager.
+This contains the configuration for desktop environments (e.g. GNOME or KDE Plasma). It only contains the base configuration though, as actual customization is handled by the user via Home Manager.
 
 ### /hardware
 Hardware enablement and hardware-related daemons/integrations (GPU unlock, LACT, input devices, VR).

@@ -112,7 +112,7 @@
       };
     in
     {
-      config = lib.mkIf osConfig.services.desktopManager.gnome.enable {
+      config = lib.mkIf osConfig.sys.desktop.desktop {
         home.packages = [ rutorrent-add ];
 
         xdg.desktopEntries.rutorrent = {

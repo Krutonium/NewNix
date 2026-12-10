@@ -18,7 +18,7 @@
         image = "${config.assets.wallpaper}";
         targets = {
           grub.enable = false;
-          gnome.enable = true;
+          gnome.enable = config.services.desktopManager.gnome.enable or false;
           plymouth.enable = false;
         };
         cursor = {

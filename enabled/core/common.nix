@@ -23,6 +23,7 @@
         fonts
         hostKeys
         firefoxNvidiaOffload
+        desktopOption
       ];
       boot = {
         kernel.sysctl = {

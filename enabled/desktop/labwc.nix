@@ -8,6 +8,10 @@
         enable = true;
         wayland.enable = true;
       };
-      environment.systemPackages = [ pkgs.waybar pkgs.foot];
+      environment.systemPackages = [
+        pkgs.waybar
+        pkgs.foot
+      ];
+      sys.desktop.desktop = true;
     };
 }

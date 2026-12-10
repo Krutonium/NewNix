@@ -55,7 +55,7 @@
 
     in
     {
-      config = lib.mkIf (osConfig.services.desktopManager.gnome.enable == true) {
+      config = lib.mkIf osConfig.sys.desktop.desktop {
         programs.firefox = {
           enable = true;
           package = mv.tip.firefox;

@@ -19,7 +19,7 @@
       );
     in
     {
-      config = lib.mkIf osConfig.services.desktopManager.gnome.enable {
+      config = lib.mkIf osConfig.sys.desktop.desktop {
         home.sessionVariables = {
           DOTNET_ROOT = "${dotnet}/share/dotnet";
         };

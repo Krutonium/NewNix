@@ -52,7 +52,7 @@
           pkgs.gnome-user-docs
           pkgs.epiphany
         ];
+        sys.desktop.desktop = true;
       };
-      options.sys.desktop.desktop = true;
     };
 }

@@ -1,5 +1,5 @@
-# TPM-backed PIN for interactive logins only: console (login) and GNOME
-# (gdm-password includes `auth substack login`). No sudo/polkit/screen unlock.
+# TPM-backed PIN for interactive logins only: console (login) and desktop login managers
+# (e.g. gdm-password includes `auth substack login`). No sudo/polkit/screen unlock.
 { inputs, ... }:
 {
   flake.nixosModules.pinpam =
