@@ -204,11 +204,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789696417,
-        "narHash": "sha256-8KlCCg5IH+mseTePQYYo1GL/M4J1fKWS4apxhWsIGuY=",
+        "lastModified": 1796931256,
+        "narHash": "sha256-e8JCIcdyB5oZ7ZORRmKg6dyz+u4jW8MKxAqa+YuX8E4=",
         "owner": "Krutonium",
         "repo": "G600-key-remap-daemon",
-        "rev": "39838d67b7af692c4fbfe601fcabcd4bd1c3d694",
+        "rev": "1ef310c02b0a7c89cd2535ed900a90aecaea2b69",
         "type": "github"
       },
       "original": {
@@ -413,11 +413,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796882969,
-        "narHash": "sha256-GylNO7pGxhT/OEBf85cQPg1Gfl7/P8nVGK8p8rVHxO4=",
+        "lastModified": 1796930901,
+        "narHash": "sha256-X/ZxDE5j0Z6DQiS94uOS8+gCAOgnp/zaZFDjx11JTNA=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "09ef3c5c1eba7a9add58c104ad96d9bfcd1204a7",
+        "rev": "31742158bf173f180b55e224636b26352b841459",
         "type": "github"
       },
       "original": {
@@ -480,11 +480,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796879494,
-        "narHash": "sha256-JmxQOU184wxw0oVflaNKBGFvcTGA+Z96/W6u9Y9EYKA=",
+        "lastModified": 1796929892,
+        "narHash": "sha256-51f2qQUiqQuxoX7E0UL23q2QH1voXV3soyGFHOnq/rU=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "de59788cdbe2a6b532cd0b7d283aefc1a2d39c87",
+        "rev": "df891ab95b516d1c3eb97a54599f3aa4beca9e86",
         "type": "github"
       },
       "original": {
