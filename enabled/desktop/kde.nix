@@ -18,14 +18,20 @@
           enable = true;
           enable32Bit = true;
         };
-        environment.systemPackages = with pkgs; [
-          kdePackages.kate
-          kdePackages.dolphin
-          kdePackages.konsole
-          kdePackages.ark
-          kdePackages.gwenview
-          kdePackages.spectacle
-          kdePackages.systemsettings
+        environment.systemPackages = with pkgs.kdePackages; [
+          #kate
+          #dolphin
+          #konsole
+          #ark
+          #gwenview
+          #spectacle
+          #systemsettings
+        ];
+        environment.plasma6.excludePackages = with pkgs.kdePackages; [
+          discover
+          khelpcenter
+          elisa
+          plasma-browser-integration
         ];
         # Needed for Home Manager dconf.settings to activate cleanly on NixOS.
         programs.dconf.enable = true;
