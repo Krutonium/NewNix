@@ -66,6 +66,25 @@
           org.kde.PlasmaShell.evaluateScript "$(< ${panelScript})"
 
         # Start menu favourites are stored by the activity manager.
+        # Remove any that aren't listed. D-Bus has no way to list them, so
+        # read its database and unlink through D-Bus.
+        db="${config.xdg.dataHome}/kactivitymanagerd/resources/database"
+        if [ -f "$db" ]; then
+          ${pkgs.sqlite}/bin/sqlite3 -readonly -separator '|' "$db" \
+            "SELECT usedActivity, targettedResource FROM ResourceLink
+             WHERE initiatingAgent = 'org.kde.plasma.favorites.applications';" |
+          while IFS='|' read -r activity resource; do
+            case " ${lib.concatStringsSep " " pinnedApps} " in
+              *" $resource "*) ;;
+              *)
+                $qdbus org.kde.ActivityManager /ActivityManager/Resources/Linking \
+                  org.kde.ActivityManager.ResourcesLinking.UnlinkResourceFromActivity \
+                  org.kde.plasma.favorites.applications "$resource" "$activity"
+                ;;
+            esac
+          done
+        fi
+
         for app in ${lib.escapeShellArgs pinnedApps}; do
           $qdbus org.kde.ActivityManager /ActivityManager/Resources/Linking \
             org.kde.ActivityManager.ResourcesLinking.LinkResourceToActivity \
