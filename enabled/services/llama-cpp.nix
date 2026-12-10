@@ -24,7 +24,7 @@
 
         n-gpu-layers = 99;
         n-cpu-moe = 28;
-        ctx-size = 131072;
+        ctx-size = 65536;
         cache-type-k = "q8_0";
         cache-type-v = "q8_0";
         flash-attn = "on";
