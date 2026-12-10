@@ -128,6 +128,8 @@
           };
           gh.enable = true;
         };
+        programs.man.enable = false;
+        manual.manpages.enable = false; # Home Manager's own home-configuration.nix(5)
       };
     };
 }

@@ -35,6 +35,13 @@
           pkgs.kdePackages.yakuake
         ];
 
+        environment.plasma6.excludePackages = with pkgs.kdePackages; [
+          discover
+          khelpcenter
+          elisa
+          plasma-browser-integration
+        ];
+
         # Native KDE/Plasma window buttons (minimize, maximize, close).
         # KWin uses: X=close, I=minimize, A=maximize, F=keep-above, etc.
         xdg.configFile."kwinrc" = {

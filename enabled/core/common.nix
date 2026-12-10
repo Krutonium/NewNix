@@ -31,6 +31,7 @@
         };
         tmp.cleanOnBoot = true;
       };
+      documentation.man.enable = false;
       nixpkgs.overlays = with inputs.self.overlays; [
         inputs.nvidia-patch.overlays.default
         InternetRadio2Computercraft
