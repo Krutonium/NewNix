@@ -14,6 +14,60 @@
       kdeColorScheme = lib.concatStrings (
         lib.filter lib.isString (builtins.split "[^a-zA-Z]" config.lib.stylix.colors.scheme)
       );
+
+      # Pinned to both the taskbar and the start menu favourites, in this order.
+      pinnedApps = map (id: "applications:${id}") [
+        "firefox.desktop"
+        "org.kde.dolphin.desktop"
+        "org.kde.konsole.desktop"
+        "steam.desktop"
+        "org.telegram.desktop.desktop"
+        "signal.desktop"
+        "Fluffychat.desktop"
+        "vesktop.desktop"
+        "legcord.desktop"
+        "org.prismlauncher.PrismLauncher.desktop"
+        "com.obsproject.Studio.desktop"
+        "idea.desktop"
+        "rider.desktop"
+      ];
+
+      # Plasma scripting: launcher icon and taskbar pins. This finds the widgets
+      # by type, so no machine-specific containment or applet IDs are needed.
+      panelScript = pkgs.writeText "plasma-panel-setup.js" ''
+        const pins = ${builtins.toJSON pinnedApps};
+        const menus = ["org.kde.plasma.kickoff", "org.kde.plasma.kicker", "org.kde.plasma.kickerdash"];
+        const taskbars = ["org.kde.plasma.icontasks", "org.kde.plasma.taskmanager"];
+
+        panels().forEach(panel => {
+          panel.widgets().forEach(widget => {
+            widget.currentConfigGroup = ["General"];
+            if (menus.indexOf(widget.type) !== -1) {
+              widget.writeConfig("icon", "nix-snowflake");
+              widget.reloadConfig();
+            }
+            if (taskbars.indexOf(widget.type) !== -1) {
+              widget.writeConfig("launchers", pins);
+              widget.reloadConfig();
+            }
+          });
+        });
+      '';
+
+      setupPanel = pkgs.writeShellScript "plasma-panel-setup" ''
+        set -e
+        qdbus=${pkgs.kdePackages.qttools}/bin/qdbus
+
+        $qdbus org.kde.plasmashell /PlasmaShell \
+          org.kde.PlasmaShell.evaluateScript "$(< ${panelScript})"
+
+        # Start menu favourites are stored by the activity manager.
+        for app in ${lib.escapeShellArgs pinnedApps}; do
+          $qdbus org.kde.ActivityManager /ActivityManager/Resources/Linking \
+            org.kde.ActivityManager.ResourcesLinking.LinkResourceToActivity \
+            org.kde.plasma.favorites.applications "$app" :global
+        done
+      '';
     in
     {
       config = lib.mkIf (osConfig.services.desktopManager.plasma6.enable or false) {
@@ -33,7 +87,25 @@
 
         home.packages = [
           pkgs.kdePackages.yakuake
+          pkgs.nixos-icons # Provides the nix-snowflake launcher icon
         ];
+
+        # Apply the launcher icon and pinned apps once Plasma is running.
+        systemd.user.services.plasma-panel-setup = {
+          Unit = {
+            Description = "Set up the Plasma launcher icon and pinned apps";
+            After = [ "plasma-plasmashell.service" ];
+            PartOf = [ "graphical-session.target" ];
+          };
+          Service = {
+            Type = "oneshot";
+            ExecStart = "${setupPanel}";
+            # plasmashell's D-Bus interface may not be ready immediately.
+            Restart = "on-failure";
+            RestartSec = 2;
+          };
+          Install.WantedBy = [ "plasma-workspace.target" ];
+        };
 
         # Native KDE/Plasma window buttons (minimize, maximize, close).
         # KWin uses: X=close, I=minimize, A=maximize, F=keep-above, etc.
