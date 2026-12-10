@@ -11,13 +11,6 @@
       inherit (builtins) parseDrvName listToAttrs map;
       appPkgs = [
         {
-          pkg = pkgs.youtube-music;
-          prettyName = "YouTube Music";
-          iconName = "youtube-music-desktop-app";
-          category = "AudioVideo";
-          startupWMClass = "com.github.th_ch.youtube_music";
-        }
-        {
           pkg = pkgs.ungoogled-chromium;
           prettyName = "UnGoogled Chromium";
           iconName = "google-chrome";
@@ -38,20 +31,6 @@
 #          iconName = "dolphin-emu";
 #          category = "Game";
 #        }
-        {
-          pkg = pkgs.plex-desktop;
-          prettyName = "Plex";
-          iconName = "plex";
-          category = "AudioVideo";
-          startupWMClass = "Plex";
-        }
-        {
-          pkg = pkgs.plezy;
-          prettyName = "Plezy";
-          iconName = "plex";
-          category = "AudioVideo";
-          startupWMClass = "com.edde746.plezy";
-        }
         #{
         #  pkg = pkgs.satisfactorymodmanager;
         #  prettyName = "Satisfactory Mod Manager";

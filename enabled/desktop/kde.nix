@@ -27,6 +27,8 @@
           kdePackages.spectacle
           kdePackages.systemsettings
         ];
+        # Needed for Home Manager dconf.settings to activate cleanly on NixOS.
+        programs.dconf.enable = true;
         sys.desktop.desktop = true;
       };
     };

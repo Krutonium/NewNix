@@ -17,6 +17,7 @@
           # still writes tui.json, which OpenCode 2 ignores.
           opencode.enable = false;
           qt.enable = false;
+          kde.enable = osConfig.services.desktopManager.plasma6.enable or false;
         };
         opacity = {
           applications = 1.0;

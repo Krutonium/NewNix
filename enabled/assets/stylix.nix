@@ -28,8 +28,8 @@
         };
         fonts = {
           monospace = {
-            name = "Ubuntu Mono Regular";
-            package = pkgs.ubuntu-classic;
+            name = "Cascadia Mono";
+            package = pkgs.cascadia-code;
           };
           sansSerif = {
             name = "Ubuntu";

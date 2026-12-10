@@ -63,6 +63,7 @@
           firefox
           dynamic-apps
           gnome-dconf
+          kde
           opencode
           git
           ssh

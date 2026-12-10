@@ -36,6 +36,29 @@
         mv.tip.telegram-desktop.overrideAttrs (_: {
           unwrapped = unwrapped;
         });
+
+      signalDesktop =
+        if (osConfig.services.desktopManager.plasma6.enable or false) then
+          pkgs.symlinkJoin {
+            name = "signal-desktop";
+            paths = [ pkgs.signal-desktop ];
+            nativeBuildInputs = [ pkgs.makeWrapper ];
+            postBuild = ''
+              wrapProgram $out/bin/signal-desktop \
+                --add-flags "--password-store=kwallet6"
+
+              # Ensure desktop launchers use the wrapped binary too.
+              if [ -f $out/share/applications/signal.desktop ]; then
+                rm -f $out/share/applications/signal.desktop
+                cp ${pkgs.signal-desktop}/share/applications/signal.desktop $out/share/applications/signal.desktop
+                chmod +w $out/share/applications/signal.desktop
+                substituteInPlace $out/share/applications/signal.desktop \
+                  --replace-fail "Exec=signal-desktop" "Exec=$out/bin/signal-desktop"
+              fi
+            '';
+          }
+        else
+          pkgs.signal-desktop;
     in
     {
       config = lib.mkIf osConfig.sys.desktop.desktop {
@@ -58,6 +81,8 @@
           # Media
           pkgs.ffmpeg-full
           pkgs.vlc
+          pkgs.plezy
+          pkgs.youtube-music
           #pkgs.deluge
           pkgs.nextcloud-client
 
@@ -77,7 +102,7 @@
           # Commuications
           pkgs.fluffychat
           telegramPatched
-          pkgs.signal-desktop
+          signalDesktop
           mv.tip.vesktop
           #mv.tip.legcord
         ];
