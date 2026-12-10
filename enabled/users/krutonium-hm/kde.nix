@@ -48,6 +48,28 @@
             [EdgeBarrier]
             CornerBarrier=false
             EdgeBarrier=0
+
+            # Night Light: 6500K during the day, 2500K at night.
+            [NightColor]
+            Active=true
+            Mode=DarkLight
+            DayTemperature=6500
+            NightTemperature=2500
+          '';
+        };
+
+        # Night Light location: Toronto, Canada. Use manual coordinates
+        # instead of automatic geolocation.
+        xdg.configFile."knighttimerc" = {
+          force = true;
+          text = ''
+            [General]
+            Source=Location
+
+            [Location]
+            Automatic=false
+            Latitude=43.6532
+            Longitude=-79.3832
           '';
         };
 
