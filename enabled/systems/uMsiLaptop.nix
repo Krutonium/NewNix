@@ -6,7 +6,8 @@
       avahi
       boot
       common
-      gnome
+      #gnome
+      kde
       uMsiLaptopModule
       stylix
       krutonium
