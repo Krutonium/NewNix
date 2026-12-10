@@ -80,10 +80,12 @@
           '';
         };
 
-        # Set Yakuake's toggle shortcut to PgDn (keeps the default as secondary).
+        # Set Yakuake's toggle shortcut to PgDn (keeps the default as secondary),
+        # and disable session restore (don't reopen windows on login).
         home.activation.configureYakuakeShortcut = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
           ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file kglobalshortcutsrc --group yakuake --key toggle-window-state "PgDown,F12,Open/Retract Yakuake"
           ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file kglobalshortcutsrc --group yakuake --key _k_friendly_name "Yakuake"
+          ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file ksmserverrc --group General --key loginMode "emptySession"
         '';
       };
     };
