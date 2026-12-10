@@ -15,10 +15,14 @@
         lib.filter lib.isString (builtins.split "[^a-zA-Z]" config.lib.stylix.colors.scheme)
       );
 
-      # Pinned to both the taskbar and the start menu favourites, in this order.
-      pinnedApps = map (id: "applications:${id}") [
-        "firefox.desktop"
-        "org.kde.dolphin.desktop"
+      # Pinned to the taskbar.
+      taskbarApps = [
+        "applications:firefox.desktop"
+        "applications:org.kde.dolphin.desktop"
+      ];
+
+      # Start menu favourites: the taskbar apps, then everything else.
+      pinnedApps = taskbarApps ++ map (id: "applications:${id}") [
         "org.kde.konsole.desktop"
         "steam.desktop"
         "org.telegram.desktop.desktop"
@@ -35,7 +39,7 @@
       # Plasma scripting: launcher icon and taskbar pins. This finds the widgets
       # by type, so no machine-specific containment or applet IDs are needed.
       panelScript = pkgs.writeText "plasma-panel-setup.js" ''
-        const pins = ${builtins.toJSON pinnedApps};
+        const pins = ${builtins.toJSON taskbarApps};
         const menus = ["org.kde.plasma.kickoff", "org.kde.plasma.kicker", "org.kde.plasma.kickerdash"];
         const taskbars = ["org.kde.plasma.icontasks", "org.kde.plasma.taskmanager"];
 
