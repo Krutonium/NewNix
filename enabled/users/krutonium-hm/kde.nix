@@ -258,6 +258,56 @@
           '';
         };
 
+        # Autostart Steam (silent) and Signal (tray), matching existing autostart options.
+        xdg.configFile."autostart/steam.desktop" = {
+          force = true;
+          text = ''
+            [Desktop Entry]
+            Categories=Network;FileTransfer;Game;
+            Comment=Application for managing and playing games on Steam
+            Exec=steam %U -silent
+            Icon=steam
+            Name=Steam
+            PrefersNonDefaultGPU=true
+            StartupNotify=true
+            Terminal=false
+            Type=Application
+            X-KDE-RunOnDiscreteGpu=true
+          '';
+        };
+
+        xdg.configFile."autostart/signal.desktop" = {
+          force = true;
+          text = ''
+            [Desktop Entry]
+            Categories=Network;InstantMessaging;Chat;
+            Comment=Private messaging from your desktop
+            Exec=signal-desktop %U --start-in-tray --use-tray-icon
+            Icon=signal-desktop
+            Name=Signal
+            StartupNotify=true
+            StartupWMClass=signal
+            Terminal=false
+            Type=Application
+          '';
+        };
+
+        xdg.configFile."autostart/org.telegram.desktop.desktop" = {
+          force = true;
+          text = ''
+            [Desktop Entry]
+            Categories=Chat;Network;InstantMessaging;Qt;
+            Comment=New era of messaging
+            Exec=Telegram -- %U -startintray
+            Icon=org.telegram.desktop
+            Name=Telegram
+            StartupNotify=true
+            StartupWMClass=TelegramDesktop
+            Terminal=false
+            Type=Application
+          '';
+        };
+
         # Set Yakuake's toggle shortcut to PgDn (keeps the default as secondary),
         # and disable session restore (don't reopen windows on login).
         home.activation.configureYakuakeShortcut = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
