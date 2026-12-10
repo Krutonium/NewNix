@@ -32,7 +32,7 @@
         "legcord.desktop"
         "org.prismlauncher.PrismLauncher.desktop"
         "com.obsproject.Studio.desktop"
-        "idea.desktop"
+        "intellij-idea.desktop"
         "rider.desktop"
       ];
 
