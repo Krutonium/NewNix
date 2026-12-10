@@ -21,7 +21,7 @@
           auto-optimise-store = true;
           trusted-users = [ "@wheel" ];
           min-free = 50 * 1000 * 1000 * 1000;
-          download-buffer-size = 524288000;
+          #download-buffer-size = 524288000;
           builders-use-substitutes = true;
           connect-timeout = 2;
           download-attempts = 3;
