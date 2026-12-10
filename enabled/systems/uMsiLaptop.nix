@@ -76,6 +76,7 @@
       networking = {
         hostName = "uMsiLaptop";
         hostId = "185e48db";
+        useNetworkd = true;
       };
       # Don't bother with the partial Vulkan Support on the iGPU
       environment.variables.VK_LOADER_DRIVERS_SELECT = "nvidia_*";

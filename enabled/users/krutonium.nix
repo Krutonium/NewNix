@@ -46,6 +46,10 @@
         ];
         hashedPasswordFile = config.sops.secrets.krutonium_password_hash.path;
       };
+      # KDE (and some GTK apps) can replace Home Manager-managed config files
+      # with real files. Back them up instead of failing the whole switch.
+      home-manager.backupFileExtension = "hm-backup";
+      home-manager.overwriteBackup = true;
       home-manager.users.krutonium = {
         home = {
           enableNixpkgsReleaseCheck = false;
