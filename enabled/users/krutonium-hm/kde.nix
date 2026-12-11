@@ -258,7 +258,7 @@
           '';
         };
 
-        # Autostart Steam (silent) and Signal (tray), matching existing autostart options.
+        # Autostart Steam (silent), Signal (tray), and Telegram (tray).
         xdg.configFile."autostart/steam.desktop" = {
           force = true;
           text = ''
@@ -305,6 +305,26 @@
             StartupWMClass=TelegramDesktop
             Terminal=false
             Type=Application
+          '';
+        };
+
+        # Disable automatic sleep (KDE PowerDevil) for AC and battery; keep screen-off behavior.
+        xdg.configFile."powerdevilrc" = {
+          force = true;
+          text = ''
+            [AC][SuspendAndShutdown]
+            AutoSuspendAction=0
+            AutoSuspendIdleTimeoutSec=0
+            PowerButtonAction=16
+
+            [Battery][SuspendAndShutdown]
+            AutoSuspendAction=0
+            AutoSuspendIdleTimeoutSec=0
+            PowerButtonAction=16
+
+            [LowBattery][SuspendAndShutdown]
+            AutoSuspendAction=0
+            AutoSuspendIdleTimeoutSec=0
           '';
         };
 
