@@ -188,7 +188,7 @@
             fullscreenrule=3
             position=450,0
             positionrule=3
-            size=1470,1059
+            size=1470,1034
             sizerule=3
             wmclass=firefox
             wmclassmatch=1
