@@ -365,7 +365,7 @@
         "narHash": "sha256-mmnEk77AphSjhcMOY7CCmtB/PfQIg0iNzMWOxLbOgO0=",
         "rev": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.1731.4d32be5ef474/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.1731.4d32be5ef474/nixexprs.tar.zst?lastModified=1796759870&rev=4d32be5ef474bfdd57d7074c70e61e1f029b62af"
       },
       "original": {
         "type": "tarball",
@@ -413,11 +413,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796930901,
-        "narHash": "sha256-X/ZxDE5j0Z6DQiS94uOS8+gCAOgnp/zaZFDjx11JTNA=",
+        "lastModified": 1796963507,
+        "narHash": "sha256-YwKw79U/sA7ILd0QuH2B5ovG5t/5f9F0/E8znY5NaOM=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "31742158bf173f180b55e224636b26352b841459",
+        "rev": "82e7f5f084de4cee5f95162f2421b4cbec197d9d",
         "type": "github"
       },
       "original": {
@@ -480,11 +480,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796929892,
-        "narHash": "sha256-51f2qQUiqQuxoX7E0UL23q2QH1voXV3soyGFHOnq/rU=",
+        "lastModified": 1796950589,
+        "narHash": "sha256-nzFn5zWvYbdLnBOPomj3m8GMVVqX7p0Or5gfCsw2UFM=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "df891ab95b516d1c3eb97a54599f3aa4beca9e86",
+        "rev": "b539097fdc9edc4b59608dbf24ed4c58adcca3db",
         "type": "github"
       },
       "original": {
