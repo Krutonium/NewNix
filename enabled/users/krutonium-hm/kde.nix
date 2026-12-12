@@ -312,23 +312,24 @@
           '';
         };
 
-        # Disable automatic sleep (KDE PowerDevil) for AC and battery; keep screen-off behavior.
+        # KDE PowerDevil: after 15 minutes idle, do nothing (no auto-sleep)
+        # on AC, battery, and low battery; keep screen-off behavior.
         xdg.configFile."powerdevilrc" = {
           force = true;
           text = ''
             [AC][SuspendAndShutdown]
             AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=0
+            AutoSuspendIdleTimeoutSec=900
             PowerButtonAction=16
 
             [Battery][SuspendAndShutdown]
             AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=0
+            AutoSuspendIdleTimeoutSec=900
             PowerButtonAction=16
 
             [LowBattery][SuspendAndShutdown]
             AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=0
+            AutoSuspendIdleTimeoutSec=900
           '';
         };
 
