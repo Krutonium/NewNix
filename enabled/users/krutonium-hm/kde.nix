@@ -150,6 +150,10 @@
             Mode=DarkLight
             DayTemperature=6500
             NightTemperature=2500
+
+            [Plugins]
+            magiclampEnabled=true
+            squashEnabled=false
           '';
         };
 
