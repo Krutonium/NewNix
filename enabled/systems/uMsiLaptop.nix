@@ -30,7 +30,7 @@
       ...
     }:
     let
-      modProbeConfig = "options iwlwifi bt_corex_active=0";
+      modProbeConfig = "options iwlwifi bt_coex_active=0";
       kernelModulesInitrd = [
         "i915"
         "kvm-intel"
@@ -77,6 +77,7 @@
         hostName = "uMsiLaptop";
         hostId = "185e48db";
         useNetworkd = true;
+        networkmanager.enable = true;
       };
       # Don't bother with the partial Vulkan Support on the iGPU
       environment.variables.VK_LOADER_DRIVERS_SELECT = "nvidia_*";
