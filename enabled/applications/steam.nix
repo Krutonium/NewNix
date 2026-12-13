@@ -18,7 +18,7 @@
       programs.steam = {
         enable = true;
         extest.enable = true;
-        package = pkgSource.steamWithMillennium;
+        #package = pkgSource.steamWithMillennium;
         dedicatedServer.openFirewall = true;
         localNetworkGameTransfers.openFirewall = true;
         remotePlay.openFirewall = true;
