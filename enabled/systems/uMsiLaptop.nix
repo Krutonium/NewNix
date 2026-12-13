@@ -77,7 +77,100 @@
         hostName = "uMsiLaptop";
         hostId = "185e48db";
         useNetworkd = true;
-        networkmanager.enable = true;
+        networkmanager = {
+          enable = true;
+          # Keep the hardware MAC stable so the router's DHCP reservations match
+          # (and don't randomize the MAC used for Wi-Fi scans).
+          wifi = {
+            macAddress = "preserve";
+            scanRandMacAddress = false;
+          };
+
+          # Bond Ethernet and Wi-Fi into one active-backup interface so the
+          # laptop keeps the same IP whether it is docked or on Wi-Fi.
+          # Both links use the Ethernet MAC, which the router reserves as
+          # 10.0.0.5, so DHCP returns 10.0.0.5 on either link.
+          ensureProfiles = {
+            environmentFiles = [ config.sops.templates."networkmanager-wifi.env".path ];
+            profiles = {
+              bond0 = {
+                connection = {
+                  id = "bond0";
+                  type = "bond";
+                  interface-name = "bond0";
+                  autoconnect = "true";
+                  autoconnect-priority = "100";
+                  autoconnect-slaves = "1";
+                };
+                ethernet = {
+                  cloned-mac-address = "d8:cb:8a:80:26:93";
+                };
+                bond = {
+                  mode = "active-backup";
+                  miimon = "100";
+                  primary = "enp3s0";
+                  fail_over_mac = "none";
+                  primary_reselect = "always";
+                  updelay = "200";
+                };
+                ipv4 = {
+                  method = "auto";
+                };
+                ipv6 = {
+                  method = "auto";
+                };
+              };
+
+              bond0-ethernet = {
+                connection = {
+                  id = "bond0-ethernet";
+                  type = "ethernet";
+                  interface-name = "enp3s0";
+                  master = "bond0";
+                  slave-type = "bond";
+                  autoconnect = "true";
+                  autoconnect-priority = "200";
+                };
+              };
+
+              bond0-wifi = {
+                connection = {
+                  id = "bond0-wifi";
+                  type = "wifi";
+                  interface-name = "wlp5s0";
+                  master = "bond0";
+                  slave-type = "bond";
+                  autoconnect = "true";
+                  autoconnect-priority = "200";
+                };
+                wifi = {
+                  mode = "infrastructure";
+                  ssid = "Speedy-5G";
+                };
+                wifi-security = {
+                  auth-alg = "open";
+                  key-mgmt = "wpa-psk";
+                  psk = "$WIFI_SPEEDY_PSK";
+                };
+              };
+            };
+          };
+        };
+      };
+
+      # Re-run the profile generator when the bond profiles change so a
+      # nixos-rebuild switch applies them without needing a reboot.
+      systemd.services.NetworkManager-ensure-profiles.restartTriggers = [
+        (builtins.hashString "sha256" (builtins.toJSON config.networking.networkmanager.ensureProfiles.profiles))
+        config.sops.secrets.wifi_speedy_psk.sopsFileHash
+      ];
+
+      # Inject the Wi-Fi PSK from sops into the declarative NM profile.
+      sops.secrets.wifi_speedy_psk = { };
+      sops.templates."networkmanager-wifi.env" = {
+        content = ''WIFI_SPEEDY_PSK="${config.sops.placeholder.wifi_speedy_psk}"'';
+        owner = "root";
+        mode = "0400";
       };
       # Don't bother with the partial Vulkan Support on the iGPU
       environment.variables.VK_LOADER_DRIVERS_SELECT = "nvidia_*";

@@ -162,7 +162,6 @@
             "ac:16:2d:9a:17:c5,uWebServer,10.0.0.1,[fd00:beef::1]"
             "18:C0:4D:04:05:E7,uGamingPC,10.0.0.2,[fd00:beef::2]"
             "30:9c:23:d3:06:fd,uServerHost,10.0.0.3,[fd00:beef::3]"
-            "44:6D:57:BB:47:B0,uMsiLaptop,10.0.0.4,[fd00:beef::4]"
             "d8:cb:8a:80:26:93,uMsiLaptopW,10.0.0.5,[fd00:beef::5]"
             "14:EB:B6:58:A1:D4,Archer,10.0.0.7,[fd00:beef::7]"
             "b0:68:e6:97:f4:37,Printer,10.0.0.8,[fd00:beef::8]"
@@ -178,7 +177,7 @@
             "uWebServer.${config.networking.domain},10.0.0.1,fd00:beef::1"
             "uGamingPC.${config.networking.domain},10.0.0.2,fd00:beef::2"
             "uServerHost.${config.networking.domain},10.0.0.3,fd00:beef::3"
-            "uMsiLaptop.${config.networking.domain},10.0.0.4,fd00:beef::4"
+            "uMsiLaptop.${config.networking.domain},10.0.0.5,fd00:beef::5"
             "Archer.${config.networking.domain},10.0.0.7,fd00:beef::7"
           ]
           ++ (map (vhost: "${vhost},10.0.0.1,fd00:beef::1") (
