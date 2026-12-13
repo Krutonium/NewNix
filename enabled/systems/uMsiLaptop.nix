@@ -118,6 +118,9 @@
                 };
                 ipv6 = {
                   method = "auto";
+                  # Use a MAC-based DHCPv6 DUID so the router can match its
+                  # MAC-keyed static reservation (fd00:beef::5) for this bond.
+                  dhcp-duid = "ll";
                 };
               };
 
