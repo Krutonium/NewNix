@@ -211,6 +211,7 @@
       networking = {
         hostName = "uGamingPC";
         hostId = "2f68fbd7";
+        networkmanager.enable = true;
       };
     };
 }
