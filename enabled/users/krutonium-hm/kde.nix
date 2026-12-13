@@ -150,10 +150,6 @@
             Mode=DarkLight
             DayTemperature=6500
             NightTemperature=2500
-
-            [Plugins]
-            magiclampEnabled=true
-            squashEnabled=false
           '';
         };
 
@@ -192,7 +188,7 @@
             fullscreenrule=3
             position=450,0
             positionrule=3
-            size=1470,1034
+            size=1470,1059
             sizerule=3
             wmclass=firefox
             wmclassmatch=1
@@ -262,85 +258,12 @@
           '';
         };
 
-        # Autostart Steam (silent), Signal (tray), and Telegram (tray).
-        xdg.configFile."autostart/steam.desktop" = {
-          force = true;
-          text = ''
-            [Desktop Entry]
-            Categories=Network;FileTransfer;Game;
-            Comment=Application for managing and playing games on Steam
-            Exec=steam %U -silent
-            Icon=steam
-            Name=Steam
-            PrefersNonDefaultGPU=true
-            StartupNotify=true
-            Terminal=false
-            Type=Application
-            X-KDE-RunOnDiscreteGpu=true
-          '';
-        };
-
-        xdg.configFile."autostart/signal.desktop" = {
-          force = true;
-          text = ''
-            [Desktop Entry]
-            Categories=Network;InstantMessaging;Chat;
-            Comment=Private messaging from your desktop
-            Exec=signal-desktop %U --start-in-tray --use-tray-icon
-            Icon=signal-desktop
-            Name=Signal
-            StartupNotify=true
-            StartupWMClass=signal
-            Terminal=false
-            Type=Application
-          '';
-        };
-
-        xdg.configFile."autostart/org.telegram.desktop.desktop" = {
-          force = true;
-          text = ''
-            [Desktop Entry]
-            Categories=Chat;Network;InstantMessaging;Qt;
-            Comment=New era of messaging
-            Exec=Telegram -- %U -startintray
-            Icon=org.telegram.desktop
-            Name=Telegram
-            StartupNotify=true
-            StartupWMClass=TelegramDesktop
-            Terminal=false
-            Type=Application
-          '';
-        };
-
-        # KDE PowerDevil: after 15 minutes idle, do nothing (no auto-sleep)
-        # on AC, battery, and low battery; keep screen-off behavior.
-        xdg.configFile."powerdevilrc" = {
-          force = true;
-          text = ''
-            [AC][SuspendAndShutdown]
-            AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=900
-            PowerButtonAction=16
-
-            [Battery][SuspendAndShutdown]
-            AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=900
-            PowerButtonAction=16
-
-            [LowBattery][SuspendAndShutdown]
-            AutoSuspendAction=0
-            AutoSuspendIdleTimeoutSec=900
-          '';
-        };
-
         # Set Yakuake's toggle shortcut to PgDn (keeps the default as secondary),
-        # disable session restore (don't reopen windows on login), and add a
-        # Ctrl+Shift+Esc shortcut for System Monitor.
-        home.activation.configureKdeShortcuts = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+        # and disable session restore (don't reopen windows on login).
+        home.activation.configureYakuakeShortcut = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
           ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file kglobalshortcutsrc --group yakuake --key toggle-window-state "PgDown,F12,Open/Retract Yakuake"
           ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file kglobalshortcutsrc --group yakuake --key _k_friendly_name "Yakuake"
           ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file ksmserverrc --group General --key loginMode "emptySession"
-          ${pkgs.kdePackages.kconfig}/bin/kwriteconfig6 --file kglobalshortcutsrc --group services --group org.kde.plasma-systemmonitor.desktop --key _launch "Ctrl+Shift+Esc,none,System Monitor"
         '';
       };
     };
