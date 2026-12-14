@@ -413,11 +413,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797229343,
-        "narHash": "sha256-Fy0sw6jsGimU0RlVxAHrNhZI8RCes8hZGcIJ/4PRDrc=",
+        "lastModified": 1797230600,
+        "narHash": "sha256-kXm5eZ6oBLDXgArj/gXhcER4JhrEZpDMr7NMXXMHWHE=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "8789f3079c89c69ef898b704780fed86a54829f7",
+        "rev": "1a67c910258690ab7d0e6d534fdc5bce8db566f5",
         "type": "github"
       },
       "original": {
@@ -474,11 +474,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797229557,
-        "narHash": "sha256-aFe84MPjauI04EyVQKMe+bc7gqgnpkaqB6iVvqNIxks=",
+        "lastModified": 1797232507,
+        "narHash": "sha256-jdRtRywPQScDalv7+tZ79xl60TL6YLQklCSkLnVQjqg=",
         "ref": "refs/heads/main",
-        "rev": "1ea041dc20f039549e6562007ad2546d90e44108",
-        "revCount": 5,
+        "rev": "95ba9618c9634910506702de390b63c6527cb44a",
+        "revCount": 6,
         "type": "git",
         "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git"
       },
