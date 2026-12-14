@@ -413,16 +413,32 @@
         ]
       },
       "locked": {
-        "lastModified": 1797223573,
-        "narHash": "sha256-RT1nWXc34kE+7YF5ZHsar2XPExuCvj0FQoLxOj58EeU=",
+        "lastModified": 1797226720,
+        "narHash": "sha256-pNb6UTBTwKktBdXiBg0/ZRUEvUEb238+vloqbFDF790=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "f6898f79a4ab5c335dd9cd3b0054990e22c08173",
+        "rev": "e374a15b4e925452c53107c1d7f604c032a0af12",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "nur",
+        "type": "github"
+      }
+    },
+    "nvdriver-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797212691,
+        "narHash": "sha256-zmPLv/oLbh5u0XLzLVvk4BIIb8U/iUYCyL2dJxUJZ2U=",
+        "owner": "nvdriver",
+        "repo": "nvdriver",
+        "rev": "ed46473769cd121b85407468b3ba2dda67e0efc9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nvdriver",
+        "repo": "nvdriver",
         "type": "github"
       }
     },
@@ -449,12 +465,34 @@
         "type": "github"
       }
     },
+    "nvidia-rs": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "nvdriver-src": "nvdriver-src",
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1797228099,
+        "narHash": "sha256-VOgX/pn9YXyjdctXa2MXiplEWEABvuDB+3tAenFG/gE=",
+        "ref": "refs/heads/main",
+        "rev": "a9df0498dbc3f77f9591a4ec9c0014b5c23888b1",
+        "revCount": 3,
+        "type": "git",
+        "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git"
+      }
+    },
     "pinpam": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
         ],
-        "rust-overlay": "rust-overlay"
+        "rust-overlay": "rust-overlay_2"
       },
       "locked": {
         "lastModified": 1780858283,
@@ -509,6 +547,7 @@
         "nixpkgs": "nixpkgs",
         "nur": "nur",
         "nvidia-patch": "nvidia-patch",
+        "nvidia-rs": "nvidia-rs",
         "pinpam": "pinpam",
         "plymouth-nixos-chase": "plymouth-nixos-chase",
         "simple-cpu-governor": "simple-cpu-governor",
@@ -519,6 +558,27 @@
       }
     },
     "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "nvidia-rs",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797176844,
+        "narHash": "sha256-1UCh4V8vr2l/OrYeVgwVdDHORYG0XsY0PHi1rqJRqpg=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "620b6d10bec8609fc1978eeab96076a56cbf8221",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_2": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
