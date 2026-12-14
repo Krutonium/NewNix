@@ -173,18 +173,18 @@
         virt-manager.enable = true;
         gamemode.enable = true;
       };
+      systemd.targets = {
+        sleep.enable = false;
+        suspend.enable = false;
+        hibernate.enable = false;
+        hybrid-sleep.enable = false;
+      };
       services = {
         xserver.videoDrivers = [ "nvidia" ];
         g600-key-remap.enable = true;
         wolTarget = {
           enable = true;
           interface = "eno1";
-        };
-        systemd.targets = {
-          sleep.enable = false;
-          suspend.enable = false;
-          hibernate.enable = false;
-          hybrid-sleep.enable = false;
         };
         udev.packages = udevPackages;
         hardware.openrgb = {
