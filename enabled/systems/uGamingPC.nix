@@ -203,6 +203,7 @@
         nvidia = {
           package = pkgs.nvidia-patch.auto-patch (config.boot.kernelPackages.nvidiaPackages.latest);
           open = true;
+          nvidiaSettings = false;
           modesetting.enable = true;
         };
       };

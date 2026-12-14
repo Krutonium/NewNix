@@ -217,7 +217,7 @@
         powerManagement.enable = true; # Runtime power management (suspend/resume)
         powerManagement.finegrained = true; # Turn GPU off when not in use (requires modesetting)
         open = false; # 950M requires proprietary driver
-        nvidiaSettings = true;
+        nvidiaSettings = false;
         package = pkgs.nvidia-patch.auto-patch (kernel.nvidiaPackages.legacy_580);
         prime = {
           offload = {
