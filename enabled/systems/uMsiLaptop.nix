@@ -1,4 +1,9 @@
-{ inputs, self, mv, ... }:
+{
+  inputs,
+  self,
+  mv,
+  ...
+}:
 {
   flake.nixosConfigurations.uMsiLaptop = inputs.nixpkgs.lib.nixosSystem {
     specialArgs = { inherit mv; };
@@ -72,6 +77,12 @@
         extraModulePackages = [ config.boot.kernelPackages.msi-ec ];
         kernelPackages = kernel;
         kernelParams = kernelParams;
+      };
+      systemd.targets = {
+        sleep.enable = false;
+        suspend.enable = false;
+        hibernate.enable = false;
+        hybrid-sleep.enable = false;
       };
       networking = {
         hostName = "uMsiLaptop";
@@ -164,7 +175,9 @@
       # Re-run the profile generator when the bond profiles change so a
       # nixos-rebuild switch applies them without needing a reboot.
       systemd.services.NetworkManager-ensure-profiles.restartTriggers = [
-        (builtins.hashString "sha256" (builtins.toJSON config.networking.networkmanager.ensureProfiles.profiles))
+        (builtins.hashString "sha256" (
+          builtins.toJSON config.networking.networkmanager.ensureProfiles.profiles
+        ))
         config.sops.secrets.wifi_speedy_psk.sopsFileHash
       ];
 
