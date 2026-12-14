@@ -89,9 +89,20 @@
         pkgs.via
       ];
       kernel = mv.tip.linuxPackages_latest;
+
+      # Used exclusively for the fancy nvdriver
+      driver = config.boot.kernelPackages.nvidiaPackages.mkDriver {
+        version = "580.178.04";
+
+        sha256_64bit = "sha256-WXWobuRb/8tib1GuM9EWmxCBhqLqR61lHnLxP6S21vk=";
+        openSha256 = "sha256-7eXEROG2rQK9+Ag26nG4jFPrnKeveVUQ0ugIAshJZPQ=";
+
+        useSettings = false;
+        usePersistenced = false;
+      };
     in
     {
-      #sys.pinpam.backend = "device"; # hardware fTPM
+      imports = [ inputs.nvidia-rs.nixosModules.nvdriver ];
 
       # Hardware
       boot = {
@@ -195,6 +206,15 @@
         };
       };
       hardware = {
+        #        nvdriver = {
+        #          enable = true;
+        #          userspace = {
+        #            provider = "nvidia";
+        #            package = driver;
+        #          };
+        #        };
+        #        firmware = [ driver.firmware ];
+
         gpuUnlock = {
           enable = true;
         };

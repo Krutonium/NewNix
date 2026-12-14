@@ -62,14 +62,15 @@
     #  url = "github:hgaiser/moonshine";
     #  inputs.nixpkgs.follows = "nixpkgs";
     #};
-#    win98se-plymouth = {
-#      url = "github:nilp0inter/plymouth-theme-win98se-inspired-nixos-theme";
-#      inputs.nixpkgs.follows = "nixpkgs";
-#    };
+    #    win98se-plymouth = {
+    #      url = "github:nilp0inter/plymouth-theme-win98se-inspired-nixos-theme";
+    #      inputs.nixpkgs.follows = "nixpkgs";
+    #    };
     xwaylandvideobridge = {
       url = "github:KDE/xwaylandvideobridge";
     };
-    gpu-unlock = { # https://github.com/Zagitta/gpu-unlock
+    gpu-unlock = {
+      # https://github.com/Zagitta/gpu-unlock
       url = "github:Zagitta/gpu-unlock";
       flake = false;
     };
@@ -91,8 +92,10 @@
       url = "github:DanielTallon/nix-packages";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    #nixpkgs-arcmenu = { url = "github:NixOS/nixpkgs/refs/pull/588459/head"; flake = false; };
-    #nixpkgs-llama-cpp = { url = "github:NixOS/nixpkgs/pull/597429/head"; flake = false; };
+    nvidia-rs = {
+      url = "git+https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
   outputs =
     inputs:
