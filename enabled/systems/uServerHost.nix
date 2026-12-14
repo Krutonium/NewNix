@@ -93,7 +93,7 @@
           package = pkgs.nvidia-patch.auto-patch (kernel.nvidiaPackages.legacy_580);
           prime.offload.enable = false;
           open = false;
-          nvidiaSettings = true;
+          nvidiaSettings = false;
           modesetting.enable = true;
           nvidiaPersistenced = true;
         };
