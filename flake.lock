@@ -474,11 +474,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797228099,
-        "narHash": "sha256-VOgX/pn9YXyjdctXa2MXiplEWEABvuDB+3tAenFG/gE=",
+        "lastModified": 1797228952,
+        "narHash": "sha256-oyj1x9hu3oKnnVpXJ4FGXcL+oRSJXJ5akLSTZAbvcDY=",
         "ref": "refs/heads/main",
-        "rev": "a9df0498dbc3f77f9591a4ec9c0014b5c23888b1",
-        "revCount": 3,
+        "rev": "7f7d093de575818cd73d52f1065542f4d90f16d7",
+        "revCount": 4,
         "type": "git",
         "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git"
       },
