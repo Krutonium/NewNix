@@ -19,11 +19,10 @@
       };
     in
     {
-      mv.tip.config.cudaCapabilities = [ "6.1" ];
       networking.firewall.allowedTCPPorts = [ 8070 ];
       services.llama-cpp = {
         enable = true;
-        package = mvCuda.tip.llama-cpp { cudaSupport = true; };
+        package = mvCuda.tip.llama-cpp;
         settings = {
           host = "0.0.0.0";
           port = 8070;
