@@ -200,7 +200,7 @@
         network.enable = true;
       };
       nix = {
-        distributedBuilds = true;
+        distributedBuilds = false;
       };
       swapDevices = [
         {
