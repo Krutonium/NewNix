@@ -1,10 +1,10 @@
-{ self, inputs, ... }: {
+{ self, mv, ... }: {
   flake.overlays.cuda12 = final: prev: {
     cudaPackages = final.cudaPackages_12;
   };
   flake.overlays.llama-cpp-new = final: prev: {
     llama-cpp = final.callPackage
-      "${inputs.nixpkgs-llama-cpp}/pkgs/by-name/ll/llama-cpp/package.nix" { };
+      "${toString mv.tip.path}/pkgs/by-name/ll/llama-cpp/package.nix" { };
   };
 
   flake.nixosModules.llama-cpp = { pkgs, mv, ... }: {
@@ -43,6 +43,7 @@
     systemd.services.llama-cpp.serviceConfig = {
       Nice = 10;
       CPUWeight = 20;
+      Environment = "GGML_CUDA_PDL=0";
     };
   };
 }
