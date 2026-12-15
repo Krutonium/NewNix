@@ -13,7 +13,7 @@
     networking.firewall.allowedTCPPorts = [ 8070 ];
     services.llama-cpp = {
       enable = true;
-      package = pkgs.llama-cpp.override { cudaSupport = true; };
+      package = mv.tip.llama-cpp.override { cudaSupport = true; };
 
       settings = {
         host = "0.0.0.0";
