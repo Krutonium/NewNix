@@ -40,6 +40,7 @@
         dusklight
         hanabi
         arcmenu
+        yapfast
       ];
       home-manager = {
         extraSpecialArgs = { inherit inputs mv; };

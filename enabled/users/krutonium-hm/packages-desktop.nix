@@ -104,6 +104,7 @@
           telegramPatched
           signalDesktop
           mv.tip.vesktop
+          pkgs.yapfast
           #mv.tip.legcord
         ];
 

@@ -554,7 +554,8 @@
         "sops-nix": "sops-nix",
         "stylix": "stylix",
         "unified-chat-overlay": "unified-chat-overlay",
-        "xwaylandvideobridge": "xwaylandvideobridge"
+        "xwaylandvideobridge": "xwaylandvideobridge",
+        "yapfast": "yapfast"
       }
     },
     "rust-overlay": {
@@ -590,6 +591,27 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "rev": "a1d4cc1f264c45d3745af0d2ca5e59d460e58777",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_3": {
+      "inputs": {
+        "nixpkgs": [
+          "yapfast",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795860178,
+        "narHash": "sha256-ohgonNy3+RvquNpQVDOiI7lanO246mw1qZ/RaBIXUFE=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "f88aa8dea8f4136a0897fd7baddb3a07481f29f6",
         "type": "github"
       },
       "original": {
@@ -827,6 +849,27 @@
       "original": {
         "owner": "KDE",
         "repo": "xwaylandvideobridge",
+        "type": "github"
+      }
+    },
+    "yapfast": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay_3"
+      },
+      "locked": {
+        "lastModified": 1797349178,
+        "narHash": "sha256-uRl9ranXIMFaYgMhrElY4NcOASTG44XxsW5rmRNxBFE=",
+        "owner": "yapfast",
+        "repo": "yapfast",
+        "rev": "a4e3ec6a40ab301ee2bc305af3a87121ccba157c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yapfast",
+        "repo": "yapfast",
         "type": "github"
       }
     }
