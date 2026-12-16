@@ -190,7 +190,7 @@ index a0f076ca98..2f84f8a936 100644
 -	}
 -	return (_history && !_history->peer->allowsForwarding())
 -		|| (_message && _message->forbidsSaving())
--		|| (_history && _screenshotProtected);
+-		|| _screenshotProtected;
 +	return false;
  }
  

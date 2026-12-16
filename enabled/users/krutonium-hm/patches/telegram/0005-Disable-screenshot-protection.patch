@@ -1,8 +1,7 @@
-diff --git a/Telegram/SourceFiles/core/core_screenshot_protection.cpp b/Telegram/SourceFiles/core/core_screenshot_protection.cpp
 index cdb94ab14c..b96d865c92 100644
 --- a/Telegram/SourceFiles/core/core_screenshot_protection.cpp
 +++ b/Telegram/SourceFiles/core/core_screenshot_protection.cpp
-@@ -58,11 +58,6 @@ void ScreenshotProtection::addReason(
+@@ -58,11 +58,6 @@
  }
  
  bool ScreenshotProtection::activeFor(not_null<QWidget*> window) const {
@@ -14,41 +13,62 @@ index cdb94ab14c..b96d865c92 100644
  	return false;
  }
  
-diff --git a/Telegram/SourceFiles/media/view/media_view_overlay_widget.cpp b/Telegram/SourceFiles/media/view/media_view_overlay_widget.cpp
-index a0f076ca98..b39f0e71c0 100644
---- a/Telegram/SourceFiles/media/view/media_view_overlay_widget.cpp
-+++ b/Telegram/SourceFiles/media/view/media_view_overlay_widget.cpp
-@@ -6143,19 +6143,9 @@ void OverlayWidget::setSystemMediaControls(
- 	_smtcSink = sink;
- }
+
+index c802f0bd02..580c4fa715 100644
+--- a/Telegram/SourceFiles/media/view/media_view_overlay_protection.cpp
++++ b/Telegram/SourceFiles/media/view/media_view_overlay_protection.cpp
+@@ -21,50 +21,16 @@
+ namespace Media::View {
  
--bool OverlayWidget::contentNeedsScreenshotProtection() const {
+ bool OverlayWidget::contentNeedsScreenshotProtection() const {
 -	if (const auto story = _stories ? _stories->story() : nullptr) {
 -		return story->forbidsForward();
 -	}
 -	return (_history && !_history->peer->allowsForwarding())
 -		|| (_message && _message->forbidsSaving());
--}
--
- void OverlayWidget::refreshScreenshotProtection() {
--	_screenshotProtected = contentNeedsScreenshotProtection();
++	return false;
+ }
+ 
+ void OverlayWidget::applyScreenshotProtection() {
 -	Platform::SetWindowScreenshotProtection(
 -		_window,
--		_screenshotProtected);
+-		_screenshotProtected || _retireProtectedWindow);
++	Platform::SetWindowScreenshotProtection(_window, false);
+ }
+ 
+ void OverlayWidget::refreshScreenshotProtection(bool carry) {
+-	const auto was = _screenshotProtected;
+-	_screenshotProtected = carry || contentNeedsScreenshotProtection();
+-	if (_screenshotProtected) {
+-		_retireProtectedWindow = false;
+-	} else if (was && Platform::ScreenshotProtectionSupported()) {
+-		if (isHidden()) {
+-			destroyProtectedWindow();
+-		} else {
+-			_retireProtectedWindow = true;
+-			_groupThumbs = nullptr;
+-			_groupThumbsRect = QRect();
+-			_chapterAnimation.stop();
+-			_chapterTimer.cancel();
+-			InvokeQueued(_window, [=] { replaceProtectedWindow(); });
+-		}
+-	}
+-	applyScreenshotProtection();
+-#ifdef Q_OS_MACOS
+-	if (!was
+-		&& _screenshotProtected
+-		&& !isHidden()
+-		&& _wrap->backend() == Ui::GL::Backend::OpenGL) {
+-		Platform::FlushWindowScreenshotProtection();
+-	}
+-#endif // Q_OS_MACOS
+-	if (_screenshotProtected
+-		&& _smtcDocument
+-		&& base::take(_smtcThumbnailSet)) {
+-		_smtcSink->videoSetThumbnail(QImage());
+-	}
 +	_screenshotProtected = false;
 +	Platform::SetWindowScreenshotProtection(_window, false);
  }
  
- void OverlayWidget::refreshSystemMediaControls() {
-diff --git a/Telegram/SourceFiles/media/view/media_view_overlay_widget.h b/Telegram/SourceFiles/media/view/media_view_overlay_widget.h
-index 27b5d051e4..309a978db7 100644
---- a/Telegram/SourceFiles/media/view/media_view_overlay_widget.h
-+++ b/Telegram/SourceFiles/media/view/media_view_overlay_widget.h
-@@ -623,7 +623,6 @@ private:
- 	Window::SessionController *findWindow(bool switchTo = true) const;
- 
- 	void refreshScreenshotProtection();
--	[[nodiscard]] bool contentNeedsScreenshotProtection() const;
- 
- 	bool _opengl = false;
- 	bool _screenshotProtected = false;
+ void OverlayWidget::destroyProtectedWindow() {
