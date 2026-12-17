@@ -310,11 +310,11 @@
     },
     "multiverse": {
       "locked": {
-        "lastModified": 1797341177,
-        "narHash": "sha256-l05OzP5J2UttvxfRuq0oz+8L3DrPJVS+qRsfn73pNqU=",
+        "lastModified": 1797444415,
+        "narHash": "sha256-jPLLaTLS2a8hV4+znPbGB3gMKN9BMRwXZLij44pUN/I=",
         "owner": "fzakaria",
         "repo": "nixpkgs-multiverse",
-        "rev": "ce29c83286b622a95c76a2d7a39fa7cac4cc9014",
+        "rev": "4fe4b9438fc4afb391da271d2e176473f7cdd6b0",
         "type": "github"
       },
       "original": {
@@ -413,11 +413,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797423138,
-        "narHash": "sha256-odJ3t0s3nj54M750IAqm8ncB9n3fLVQPX/xUbClI13g=",
+        "lastModified": 1797483254,
+        "narHash": "sha256-Mp6pZ1yPj3Um9IVsWICn1+Phryu+HlRUwMee7LWG5Y8=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "54622da62f2cedc8620d02d15d0c28c558f42bce",
+        "rev": "6b1d6bb0393403b6a81d066c6688494d1ff2b7bd",
         "type": "github"
       },
       "original": {
@@ -860,11 +860,11 @@
         "rust-overlay": "rust-overlay_3"
       },
       "locked": {
-        "lastModified": 1797349178,
-        "narHash": "sha256-uRl9ranXIMFaYgMhrElY4NcOASTG44XxsW5rmRNxBFE=",
+        "lastModified": 1797466199,
+        "narHash": "sha256-88wsvnYDqoO+U4HJn4MSSin4CWC7+eq2sxTnkP6VBsw=",
         "owner": "yapfast",
         "repo": "yapfast",
-        "rev": "a4e3ec6a40ab301ee2bc305af3a87121ccba157c",
+        "rev": "852b09e567f7d2748afa9ebba7039df9b82da631",
         "type": "github"
       },
       "original": {
