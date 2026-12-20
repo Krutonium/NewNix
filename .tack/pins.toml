@@ -65,7 +65,7 @@ group = "Software"
 [inputs.sops-nix]
 url = "gh:Mic92/sops-nix"
 group = "Software"
-[inputs.InternetRadio2ComputerCraft]
+[inputs.InternetRadio2Computercraft]
 url = "gh:Krutonium/InternetRadio2Computercraft"
 group = "Software"
 [inputs.hytale-launcher-nix]
