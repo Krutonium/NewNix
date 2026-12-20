@@ -99,9 +99,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "179a033a1517a57d9d12b4e100d777e7817aaea1",
-    "narHash": "sha256-uLCHqlHubGxUonvJeCVJEzescAUv+9ionzipshclYyQ=",
-    "lastModified": 1797726259
+    "rev": "dd48a08d712dc7b9b40df287c92a87e4e77b193e",
+    "narHash": "sha256-nXAfIv2uot06S6THNE5K/10S3g/d3gDuHshKceCO43k=",
+    "lastModified": 1797729309
   },
   "nvidia-patch": {
     "type": "github",
@@ -115,9 +115,9 @@
     "type": "git",
     "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git",
     "ref": "HEAD",
-    "rev": "1d4893c5a35f69e910a77da2a36a6987bbf466dc",
-    "narHash": "sha256-5/1c3EaPAGVNH2bsCni5OCuuBBuq9EYnJMXaxdIwJu0=",
-    "lastModified": 1797238080
+    "rev": "67790e0ba9ff3702dceccb311cd6e30ef2e74b6a",
+    "narHash": "sha256-SW8rUBrxiwPHjQFHxAOIaqTDXHvPqeBOLu/406pn/+0=",
+    "lastModified": 1797729087
   },
   "plymouth-nixos-chase": {
     "type": "github",

@@ -32,50 +32,71 @@ flake-utils = ["utils"]   # nvidia-patch calls it `utils`
 # Main nixpkgs sources
 [inputs.nixpkgs]
 url = "gh:NixOS/nixpkgs/nixos-26.11"
+group = "Main Package Sources"
 [inputs.multiverse]
 url = "gh:fzakaria/nixpkgs-multiverse"
+group = "Main Package Sources"
 
 # Deduplicated Other Inputs
 [inputs.flake-parts]
 url = "gh:hercules-ci/flake-parts"
+group = "Deduplicators"
 [inputs.flake-utils]
 url = "gh:numtide/flake-utils"
+group = "Deduplicators"
 
 # Misc Other Stuff
 [inputs.import-tree]
 url = "gh:vic/import-tree"
+group = "Software"
 [inputs.home-manager]
 url = "gh:nix-community/home-manager/release-26.11"
+group = "Software"
 [inputs.nur]
 url = "gh:nix-community/nur"
+group = "Software"
 [inputs.stylix]
 url = "gh:nix-community/stylix/release-26.11"
+group = "Software"
 [inputs.sops-nix]
 url = "gh:Mic92/sops-nix"
+group = "Software"
 [inputs.InternetRadio2ComputerCraft]
 url = "gh:Krutonium/InternetRadio2Computercraft"
+group = "Software"
 [inputs.hytale-launcher-nix]
 url = "gh:JPyke3/hytale-launcher-nix"
+group = "Software"
 [inputs.nix-index-database]
 url = "gh:nix-community/nix-index-database"
+group = "Software"
 [inputs.unified-chat-overlay]
 url = "gh:Krutonium/unified-chat-overlay"
+group = "Software"
 [inputs.plymouth-nixos-chase]
 url = "gh:DanielTallon/nix-packages"
+group = "Software"
 [inputs.nvidia-rs]
 url = "fj:Krutonium/nvidia-rs-flake.git"
+group = "Software"
 [inputs.yapfast]
 url = "gh:yapfast/yapfast"
+group = "Software"
 
 # Hardware Stuff
 [inputs.gpu-unlock]
 url = "gh:Zagitta/gpu-unlock"
+group = "Hardware"
 flake = false
 [inputs.nvidia-patch]
 url = "gh:icewind1991/nvidia-patch-nixos"
+group = "Hardware"
 [inputs.g600-key-remap-daemon]
 url = "gh:Krutonium/G600-key-remap-daemon"
+group = "Hardware"
 [inputs.simple-cpu-governor]
 url = "gh:krutonium/simple-cpu-governor"
+group = "Hardware"
 [inputs.ada305]
 url = "gh:Krutonium/ADA-305"
+group = "Hardware"
