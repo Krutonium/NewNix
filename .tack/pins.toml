@@ -1,0 +1,80 @@
+# tack pins
+# edit by hand or with tack add / rm / alias
+# nix reads pins.lock.json
+# this file drives tack update
+[tack]
+recomposable = true
+
+# shorturl schemes
+# scheme rest expands rest into {path}
+[shorturls]
+gh = "github:{path}"
+fj = "git+https://git.krutonium.ca/{path}"
+
+# all_follow maps input names to the top-level pin they follow
+# opt out per-input with exclude_follow
+[all_follow]
+nixpkgs = "nixpkgs"
+flake-parts = ["flake-parts"]
+flake-utils = ["utils"]   # nvidia-patch calls it `utils`
+# nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
+
+# inputs.<name> fields
+#   url             required, shorturl ok, ?rev=<sha> pins an exact commit
+#   type            flake (default), fetch, or fixed
+#   flake           legacy false means type = "fetch"
+#   follows         { child = "pin" } override map
+#   exclude_follow  all_follow names to skip
+#   dir             subdir holding flake.nix
+#   submodules      fetch git submodules
+#   unpack          fixed-only tarball or file
+
+# Main nixpkgs sources
+[inputs.nixpkgs]
+url = "gh:NixOS/nixpkgs/nixos-26.11"
+[inputs.multiverse]
+url = "gh:fzakaria/nixpkgs-multiverse"
+
+# Deduplicated Other Inputs
+[inputs.flake-parts]
+url = "gh:hercules-ci/flake-parts"
+[inputs.flake-utils]
+url = "gh:numtide/flake-utils"
+
+# Misc Other Stuff
+[inputs.import-tree]
+url = "gh:vic/import-tree"
+[inputs.home-manager]
+url = "gh:nix-community/home-manager/release-26.11"
+[inputs.nur]
+url = "gh:nix-community/nur"
+[inputs.stylix]
+url = "gh:nix-community/stylix/release-26.11"
+[inputs.sops-nix]
+url = "gh:Mic92/sops-nix"
+[inputs.InternetRadio2ComputerCraft]
+url = "gh:Krutonium/InternetRadio2Computercraft"
+[inputs.hytale-launcher-nix]
+url = "gh:JPyke3/hytale-launcher-nix"
+[inputs.nix-index-database]
+url = "gh:nix-community/nix-index-database"
+[inputs.unified-chat-overlay]
+url = "gh:Krutonium/unified-chat-overlay"
+[inputs.plymouth-nixos-chase]
+url = "gh:DanielTallon/nix-packages"
+[inputs.nvidia-rs]
+url = "fj:Krutonium/nvidia-rs-flake.git"
+[inputs.yapfast]
+url = "gh:yapfast/yapfast"
+
+# Hardware Stuff
+[inputs.gpu-unlock]
+url = "gh:Zagitta/gpu-unlock"
+[inputs.nvidia-patch]
+url = "gh:icewind1991/nvidia-patch-nixos"
+[inputs.g600-key-remap-daemon]
+url = "gh:Krutonium/G600-key-remap-daemon"
+[inputs.simple-cpu-governor]
+url = "gh:krutonium/simple-cpu-governor"
+[inputs.ada305]
+url = "gh:Krutonium/ADA-305"

@@ -100,6 +100,10 @@
       users.groups.media = { gid = 989; };
       programs = {
         direnv.enable = true;
+        tack = {
+          enable = true;
+          nixConfTokens = true;
+        };
         fuse = {
           enable = true;
           userAllowOther = true;
