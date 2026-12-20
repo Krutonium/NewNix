@@ -216,7 +216,7 @@
         #        firmware = [ driver.firmware ];
 
         gpuUnlock = {
-          enable = true;
+          enable = false;
         };
         graphics.enable = true;
         cpu.amd.updateMicrocode = true;
