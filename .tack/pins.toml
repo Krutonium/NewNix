@@ -70,6 +70,7 @@ url = "gh:yapfast/yapfast"
 # Hardware Stuff
 [inputs.gpu-unlock]
 url = "gh:Zagitta/gpu-unlock"
+flake = false
 [inputs.nvidia-patch]
 url = "gh:icewind1991/nvidia-patch-nixos"
 [inputs.g600-key-remap-daemon]
