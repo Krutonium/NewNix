@@ -36,10 +36,7 @@
         inputs.nvidia-patch.overlays.default
         InternetRadio2Computercraft
         hytale-launcher
-        discord-canary-vulkan-patch
         dusklight
-        hanabi
-        arcmenu
         yapfast
       ];
       home-manager = {
