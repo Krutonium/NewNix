@@ -56,7 +56,7 @@
         set -e
         ${common_git}/bin/common_git
         cd ~/NixOS
-        ${tack}/bin/tack update || true
+        ${pkgs.tack}/bin/tack update || true
         git add .tack
         if ! git diff --cached --quiet -- .tack; then
           git commit -m "tack: update pins" -- .tack
