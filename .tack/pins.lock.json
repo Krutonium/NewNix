@@ -1,5 +1,5 @@
 {
-  "InternetRadio2ComputerCraft": {
+  "InternetRadio2Computercraft": {
     "type": "github",
     "owner": "Krutonium",
     "repo": "InternetRadio2Computercraft",
@@ -91,17 +91,17 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "458eea23fac6699754aa45b16e705cbb3ce75ef3",
-    "narHash": "sha256-YUuczPj9zHlTbte2pekR56cN5hZ5B9ykGG3jCao9bEo=",
-    "lastModified": 1797630458
+    "rev": "278fc0985ac9e8660f513971a9192699f0b63dd1",
+    "narHash": "sha256-UgwRsfGoNoMjKFOyAY/xWPsF2XcxUUAt54h///W4ceU=",
+    "lastModified": 1797719385
   },
   "nur": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "4c8369c363cf3381fb9fefc3e3d2651c14908351",
-    "narHash": "sha256-PzZr21ff4sgeDDXIpMwV//drGu+O0nBnk96AeBghdA8=",
-    "lastModified": 1797740055
+    "rev": "ce8e3927f4167cbc43b75da9febc394eccaf1cf0",
+    "narHash": "sha256-TdiiaVmKehEGSHWkiYtE1JjlekKBzrSQ/NFM5e1aKQw=",
+    "lastModified": 1797743498
   },
   "nvidia-patch": {
     "type": "github",
