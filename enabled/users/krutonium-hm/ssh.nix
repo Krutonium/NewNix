@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.ssh =
+  flake.lib.homeModules.ssh =
     { ... }:
     {
       programs.ssh = {

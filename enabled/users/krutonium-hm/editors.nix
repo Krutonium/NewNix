@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.editors =
+  flake.lib.homeModules.editors =
     {
       pkgs,
       lib,

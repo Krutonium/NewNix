@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.gnome-dconf =
+  flake.lib.homeModules.gnome-dconf =
     {
       pkgs,
       lib,

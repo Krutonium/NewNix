@@ -10,7 +10,7 @@
       imports = [
         self.nixosModules.assets
       ];
-      home-manager.users.krutonium.imports = [ self.homeModules.stylix ];
+      home-manager.users.krutonium.imports = [ self.lib.homeModules.stylix ];
       stylix = {
         enable = true;
         autoEnable = true;

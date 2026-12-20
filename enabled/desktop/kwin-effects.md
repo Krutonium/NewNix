@@ -42,7 +42,7 @@ In the Plasma/KDE Home Manager module (`enabled/users/krutonium-hm/kde.nix` in t
 ```nix
 { ... }:
 {
-  flake.homeModules.kde =
+  flake.lib.homeModules.kde =
     { lib, pkgs, osConfig, ... }:
     let
       burnMyWindowsHexagon = pkgs.fetchzip {

@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.krutonium-config =
+  flake.lib.homeModules.krutonium-config =
     {
       pkgs,
       lib,

@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.xdg =
+  flake.lib.homeModules.xdg =
     { ... }:
     {
       xdg = {

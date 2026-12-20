@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.labwc = { config, lib, pkgs, ... }:
+  flake.lib.homeModules.labwc = { config, lib, pkgs, ... }:
     let
       cfg = config.wayland.windowManager.labwc;
     in

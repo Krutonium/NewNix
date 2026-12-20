@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.stylix =
+  flake.lib.homeModules.stylix =
     {
       osConfig,
       pkgs,

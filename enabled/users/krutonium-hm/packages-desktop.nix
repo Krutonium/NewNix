@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.packages-desktop =
+  flake.lib.homeModules.packages-desktop =
     {
       osConfig,
       lib,

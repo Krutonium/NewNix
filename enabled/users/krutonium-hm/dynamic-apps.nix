@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.dynamic-apps =
+  flake.lib.homeModules.dynamic-apps =
     # https://github.com/vinceliuice/McMojave-circle/blob/master/src/apps/scalable/youtube-music-desktop-app.svg
     # Use that to find icon names
     # https://specifications.freedesktop.org/menu-spec/latest/category-registry.html

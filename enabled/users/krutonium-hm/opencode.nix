@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.opencode =
+  flake.lib.homeModules.opencode =
     { pkgs, mv, ... }:
     {
       # I want to preface this with the following statement: I don't use this for programming.

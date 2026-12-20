@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.firefox =
+  flake.lib.homeModules.firefox =
     {
       pkgs,
       inputs,

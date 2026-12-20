@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.terminal =
+  flake.lib.homeModules.terminal =
     { pkgs, ... }:
     {
       # Create .config/fish/config.fish with contents

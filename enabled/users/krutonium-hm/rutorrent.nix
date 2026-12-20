@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.rutorrent =
+  flake.lib.homeModules.rutorrent =
     {
       pkgs,
       lib,

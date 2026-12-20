@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.kde =
+  flake.lib.homeModules.kde =
     {
       config,
       lib,

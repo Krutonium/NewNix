@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.homeModules.git =
+  flake.lib.homeModules.git =
     { ... }:
     {
       programs.git = {

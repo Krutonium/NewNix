@@ -63,7 +63,7 @@
         };
         programs.home-manager.enable = true;
         targets.genericLinux.enable = true;
-        imports = with self.homeModules; [
+        imports = with self.lib.homeModules; [
           firefox
           dynamic-apps
           gnome-dconf
