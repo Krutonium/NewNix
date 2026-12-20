@@ -56,16 +56,14 @@
         set -e
         ${common_git}/bin/common_git
         cd ~/NixOS
-        nix flake update --commit-lock-file || true
+        ${tack}/bin/tack update || true
+        git add .tack
+        if ! git diff --cached --quiet -- .tack; then
+          git commit -m "tack: update pins" -- .tack
+        fi
         git push || true
       '';
 
-      #      switch = pkgs.writeShellScriptBin "nswitch" ''
-      #        set -e
-      #        ${common_git}/bin/common_git
-      #        cd ~/NixOS
-      #        nh os switch .
-      #      '';
       switch = pkgs.writeShellScriptBin "nswitch" ''
         set -euo pipefail
 
