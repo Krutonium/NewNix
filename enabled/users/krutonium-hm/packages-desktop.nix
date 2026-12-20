@@ -105,6 +105,7 @@
           signalDesktop
           mv.tip.vesktop
           pkgs.yapfast
+          kdePackages.konversation
           #mv.tip.legcord
         ];
 
