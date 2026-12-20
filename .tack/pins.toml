@@ -10,6 +10,7 @@ recomposable = true
 [shorturls]
 gh = "github:{path}"
 fj = "git+https://git.krutonium.ca/{path}"
+pr = "https://github.com/NixOS/nixpkgs/pull/{path}"
 
 # all_follow maps input names to the top-level pin they follow
 # opt out per-input with exclude_follow
@@ -32,13 +33,13 @@ flake-utils = ["utils"]   # nvidia-patch calls it `utils`
 # Main nixpkgs sources
 [inputs.nixpkgs]
 url = "gh:NixOS/nixpkgs/nixos-26.11"
-group = "Main Package Sources"
+group = "Nix"
 patches = [
-  "https://github.com/NixOS/nixpkgs/pull/588459"
+  "pr:588459"
 ]
 [inputs.multiverse]
 url = "gh:fzakaria/nixpkgs-multiverse"
-group = "Main Package Sources"
+group = "Nix"
 
 # Deduplicated Other Inputs
 [inputs.flake-parts]
