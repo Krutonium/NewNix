@@ -47,9 +47,15 @@
           fallback = true;
         };
         # Map all Flake Inputs to Registry Entries.
-        registry = (lib.mapAttrs (_: value: { flake = value; }) inputs) // {
-          nixpkgs.flake = inputs.nixpkgs;
-        };
+        registry =
+          (lib.mapAttrs (_: value: { flake = value; }) (
+            lib.filterAttrs (
+              name: value: !(lib.hasPrefix "_" name) && lib.isAttrs value && value ? outPath
+            ) inputs
+          ))
+          // {
+            nixpkgs.flake = inputs.nixpkgs;
+          };
         nixPath = lib.mapAttrsToList (key: value: "${key}=${value.to.path}") config.nix.registry;
         gc = {
           automatic = true;
