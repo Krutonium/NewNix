@@ -138,10 +138,10 @@
           device = "UUID=67C9-9661";
           fsType = "vfat";
         };
-        #"/games" = {
-        #  device = "UUID=2f94b423-9ca0-4ad4-a351-38e4efc4e02a";
-        #  fsType = "bcachefs";
-        #};
+        "/games" = {
+          device = "UUID=2f94b423-9ca0-4ad4-a351-38e4efc4e02a";
+          fsType = "bcachefs";
+        };
         "/uWebServer" = {
           device = "krutonium@krutonium.ca:/";
           fsType = "sshfs";
