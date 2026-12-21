@@ -38,6 +38,7 @@
         hytale-launcher
         dusklight
         yapfast
+        tack
       ];
       home-manager = {
         extraSpecialArgs = { inherit inputs mv; };

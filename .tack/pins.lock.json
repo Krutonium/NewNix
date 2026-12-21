@@ -1,4 +1,28 @@
 {
+  "$declared": {
+    "InternetRadio2Computercraft": "github:Krutonium/InternetRadio2Computercraft",
+    "ada305": "github:Krutonium/ADA-305",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "flake-utils": "github:numtide/flake-utils",
+    "g600-key-remap-daemon": "github:Krutonium/G600-key-remap-daemon",
+    "gpu-unlock": "github:Zagitta/gpu-unlock",
+    "home-manager": "github:nix-community/home-manager/release-26.11",
+    "hytale-launcher-nix": "github:JPyke3/hytale-launcher-nix",
+    "import-tree": "github:vic/import-tree",
+    "multiverse": "github:fzakaria/nixpkgs-multiverse",
+    "nix-index-database": "github:nix-community/nix-index-database",
+    "nixpkgs": "github:NixOS/nixpkgs/nixos-26.11",
+    "nur": "github:nix-community/nur",
+    "nvidia-patch": "github:icewind1991/nvidia-patch-nixos",
+    "nvidia-rs": "git+https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git",
+    "plymouth-nixos-chase": "github:DanielTallon/nix-packages",
+    "simple-cpu-governor": "github:krutonium/simple-cpu-governor",
+    "sops-nix": "github:Mic92/sops-nix",
+    "stylix": "github:nix-community/stylix/release-26.11",
+    "tack": "github:manic-systems/tack",
+    "unified-chat-overlay": "github:Krutonium/unified-chat-overlay",
+    "yapfast": "github:yapfast/yapfast"
+  },
   "InternetRadio2Computercraft": {
     "type": "github",
     "owner": "Krutonium",
@@ -93,7 +117,22 @@
     "repo": "nixpkgs",
     "rev": "278fc0985ac9e8660f513971a9192699f0b63dd1",
     "narHash": "sha256-UgwRsfGoNoMjKFOyAY/xWPsF2XcxUUAt54h///W4ceU=",
-    "lastModified": 1797719385
+    "lastModified": 1797719385,
+    "patched": {
+      "path": "/nix/store/r58hzljpcqaabl67ih8gxqawbk6avzwm-source",
+      "narHash": "sha256-BRV+VYNffAHojywzJyNbibco8rDre59y7s9J//qnVNM=",
+      "lastModified": 1797719385,
+      "patches": [
+        {
+          "source": "pr:588459",
+          "url": "https://github.com/NixOS/nixpkgs/pull/588459",
+          "file": "patches/nixpkgs/pr-588459.patch",
+          "sha256": "b1a78e8576f45f323dd2c03b28889c3a58e87890dbd34e0a93fd1eebc5d08266",
+          "head": "e322e702bddf87be50b8a581f4340df015d6845e"
+        }
+      ],
+      "diff": "fac99fe334a7f8b7867f565453c84c6069502d98db89d5aed687dbbe8e8baccd"
+    }
   },
   "nur": {
     "type": "github",
