@@ -115,6 +115,11 @@
         extraModulePackages = kernelModulePackages;
         kernelPackages = kernel;
         supportedFilesystems = [ "bcachefs" ];
+        bcachefs.package =
+          (import inputs.nixpkgs-pr601905 {
+            inherit (pkgs.stdenv.hostPlatform) system;
+            inherit (config.nixpkgs) config;
+          }).bcachefs-tools;
       };
       virtualisation.libvirtd.enable = true;
       swapDevices = [

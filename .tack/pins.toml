@@ -107,3 +107,6 @@ group = "Hardware"
 [inputs.ada305]
 url = "gh:Krutonium/ADA-305"
 group = "Hardware"
+[inputs.bcachefs]
+url = "gh:NixOS/nixpkgs/pull/601905/head"
+group = "Hardware"

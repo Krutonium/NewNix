@@ -2,6 +2,7 @@
   "$declared": {
     "InternetRadio2Computercraft": "github:Krutonium/InternetRadio2Computercraft",
     "ada305": "github:Krutonium/ADA-305",
+    "bcachefs": "github:NixOS/nixpkgs/pull/601905/head",
     "flake-parts": "github:hercules-ci/flake-parts",
     "flake-utils": "github:numtide/flake-utils",
     "g600-key-remap-daemon": "github:Krutonium/G600-key-remap-daemon",
@@ -38,6 +39,15 @@
     "rev": "bb9efaec28074cfc91ea5769bbbff11262caa18a",
     "narHash": "sha256-H8jf4Kcxzbvf1H0nwKsHL+cx0xXgSYRvD2oHsa15yb4=",
     "lastModified": 1793753801
+  },
+  "bcachefs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "d52a3722bb2d628fb51e117f0f261743d243e930",
+    "narHash": "sha256-GKsEfNbZVT6cp6UJAI0CMzf/kj1oLREdKEAQWLbNJDQ=",
+    "lastModified": 1797705970,
+    "public": true
   },
   "flake-parts": {
     "type": "github",
@@ -138,9 +148,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "3d42a5691e98806b5d8a1bd9c8e4360382f73f70",
-    "narHash": "sha256-GJiANMc1Ojt3EMfp/4r9kTqRXAJDPuApPSh6Sr/hKC8=",
-    "lastModified": 1797842210
+    "rev": "499da17762853b2bbe741604f95d6bc25e6a7cc2",
+    "narHash": "sha256-JMY6kThumPod44fLUiL+ymjqETKouf589eeOrm5rxKA=",
+    "lastModified": 1797843577
   },
   "nvidia-patch": {
     "type": "github",
