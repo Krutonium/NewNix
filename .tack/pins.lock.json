@@ -99,9 +99,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "59b661ff3dd39a97cadd56d71336f0352bb6a2ce",
-    "narHash": "sha256-LG0byfR3VivJ9BAjOH8p6O29yhjKvmDCyNvRNcygsfE=",
-    "lastModified": 1797827846
+    "rev": "3d42a5691e98806b5d8a1bd9c8e4360382f73f70",
+    "narHash": "sha256-GJiANMc1Ojt3EMfp/4r9kTqRXAJDPuApPSh6Sr/hKC8=",
+    "lastModified": 1797842210
   },
   "nvidia-patch": {
     "type": "github",
@@ -150,6 +150,14 @@
     "rev": "c8a6be49c0593703dc865c8b139ca3d50ffac451",
     "narHash": "sha256-buVxjx9JBaAM7XKRxfGqdIn92XEVZ1hJ29mRWmKWcLw=",
     "lastModified": 1796787155
+  },
+  "tack": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "tack",
+    "rev": "9c920dc8906f9601065ee43f28672a4c16635b70",
+    "narHash": "sha256-U/CPLXRS5vsNLKGJz1OxwtF5lL1FtoL8Z7S4/agvSRU=",
+    "lastModified": 1797781091
   },
   "unified-chat-overlay": {
     "type": "github",

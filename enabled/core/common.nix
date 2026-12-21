@@ -99,7 +99,6 @@
         direnv.enable = true;
         tack = {
           enable = true;
-          package = mv.tip.tack;
           nixConfTokens = true;
         };
         fuse = {

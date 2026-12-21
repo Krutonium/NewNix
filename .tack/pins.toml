@@ -87,6 +87,9 @@ group = "Software"
 [inputs.yapfast]
 url = "gh:yapfast/yapfast"
 group = "Software"
+[inputs.tack]
+url = "gh:manic-systems/tack"
+group = "Software"
 
 # Hardware Stuff
 [inputs.gpu-unlock]
