@@ -27,6 +27,8 @@
           mmproj = "/var/lib/llama-models/UD-IQ4_XS/mmproj-F16.gguf";
           no-mmproj-offload = true;
 
+          ui-config = builtins.toJSON { enableMcp = true; };
+
           n-gpu-layers = 99;
           n-cpu-moe = 30;
           ctx-size = 65536;
