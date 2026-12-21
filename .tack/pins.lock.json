@@ -99,9 +99,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "b8cdcaffe53f068ed6b065901a860351d387afd1",
-    "narHash": "sha256-tezyveFD/AOOu8yUBBDXiNHME9Cus4jQinw6gnVItPI=",
-    "lastModified": 1797809909
+    "rev": "59b661ff3dd39a97cadd56d71336f0352bb6a2ce",
+    "narHash": "sha256-LG0byfR3VivJ9BAjOH8p6O29yhjKvmDCyNvRNcygsfE=",
+    "lastModified": 1797827846
   },
   "nvidia-patch": {
     "type": "github",
@@ -123,9 +123,9 @@
     "type": "github",
     "owner": "DanielTallon",
     "repo": "nix-packages",
-    "rev": "7b076ed9a56a4d04fa69dabe9b65cfcb04615594",
-    "narHash": "sha256-ttqZKkP86gk1APAU9SOW4/sLZArIyvfj33BlBugGFEQ=",
-    "lastModified": 1797787819
+    "rev": "060cadc60c5a9f639facf7fe6fb01d7c7a276574",
+    "narHash": "sha256-xZ1OaulaDodvGQ76JXRZRystruSr8Gx9fafJaIgD59U=",
+    "lastModified": 1797820699
   },
   "simple-cpu-governor": {
     "type": "github",
