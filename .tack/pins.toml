@@ -107,6 +107,8 @@ group = "Hardware"
 [inputs.ada305]
 url = "gh:Krutonium/ADA-305"
 group = "Hardware"
+
+# TODO: Remove when nixpkgs unstable bcachefs-tools is 1.40.2 or better
 [inputs.bcachefs]
 url = "gh:NixOS/nixpkgs/pull/601905/head"
 group = "Hardware"

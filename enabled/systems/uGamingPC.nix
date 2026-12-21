@@ -115,7 +115,7 @@
         extraModulePackages = kernelModulePackages;
         kernelPackages = kernel;
         supportedFilesystems = [ "bcachefs" ];
-        bcachefs.package =
+        bcachefs.package = # TODO: switch to mv.tip.bcachefs-tools when unstable version of the package is 1.40.2 or better
           (import inputs.bcachefs {
             inherit (pkgs.stdenv.hostPlatform) system;
             inherit (config.nixpkgs) config;
