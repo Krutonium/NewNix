@@ -116,7 +116,7 @@
         kernelPackages = kernel;
         supportedFilesystems = [ "bcachefs" ];
         bcachefs.package =
-          (import inputs.nixpkgs-pr601905 {
+          (import inputs.bcachefs {
             inherit (pkgs.stdenv.hostPlatform) system;
             inherit (config.nixpkgs) config;
           }).bcachefs-tools;
