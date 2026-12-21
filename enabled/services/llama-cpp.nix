@@ -23,14 +23,15 @@
         settings = {
           host = "0.0.0.0";
           port = 8070;
-          model = "/var/lib/llama-models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf";
+          #model = "/var/lib/llama-models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf";
+          model = "/var/lib/llama-models/Qwen4-35B-A3B-abliterated-GGUF/Qwen4-35B-A3B-abliterated-Mix-33G.gguf";
           mmproj = "/var/lib/llama-models/UD-IQ4_XS/mmproj-F16.gguf";
           no-mmproj-offload = true;
 
           ui-config = builtins.toJSON { enableMcp = true; };
 
           n-gpu-layers = 99;
-          n-cpu-moe = 30;
+          n-cpu-moe = 32;
           ctx-size = 65536;
           cache-type-k = "q8_0";
           cache-type-v = "q8_0";
