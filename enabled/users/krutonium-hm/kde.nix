@@ -28,7 +28,7 @@
         "org.telegram.desktop.desktop"
         "signal.desktop"
         "Fluffychat.desktop"
-        "vesktop.desktop"
+        "io.github.yapfast.Yapfast.desktop"
         "legcord.desktop"
         "org.prismlauncher.PrismLauncher.desktop"
         "com.obsproject.Studio.desktop"

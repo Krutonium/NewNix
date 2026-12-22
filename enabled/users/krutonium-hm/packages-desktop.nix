@@ -103,7 +103,7 @@
           pkgs.fluffychat
           telegramPatched
           signalDesktop
-          mv.tip.vesktop
+          #mv.tip.vesktop
           pkgs.yapfast
           pkgs.kdePackages.konversation
           #mv.tip.legcord

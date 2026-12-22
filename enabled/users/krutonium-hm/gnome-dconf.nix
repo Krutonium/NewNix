@@ -269,13 +269,8 @@
               [
                 (mkDictionaryEntry [
                   "id"
-                  "vesktop.desktop"
+                  "io.github.yapfast.Yapfast.desktop"
                 ])
-                (mkDictionaryEntry [
-                  "icon"
-                  "dev.vencord.Vesktop"
-                ])
-
               ]
               [
                 (mkDictionaryEntry [
