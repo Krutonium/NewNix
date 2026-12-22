@@ -148,7 +148,10 @@
           subvol = "autobrr";
           mountPoint = "/var/lib/private/autobrr";
         }
-
+        {
+          subvol = "aosp-clang";
+          mountPoint = "/opt/aosp-clang";
+        }
       ];
       btrfsUUID = "/dev/disk/by-uuid/a018b12f-6567-4edb-8026-be9292738b4d";
       btrfsFileSystems = builtins.listToAttrs (
