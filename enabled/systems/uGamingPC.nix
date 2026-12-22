@@ -19,6 +19,7 @@
       uGamingPCModule
       stylix
       krutonium
+      ryzen-undervolt
       steam
       sops
       pipewire
