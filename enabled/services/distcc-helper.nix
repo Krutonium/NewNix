@@ -12,6 +12,8 @@
         stats.enable = true;
         openFirewall = !isRouter;
       };
+      programs.nix-ld.enable = true;
+      systemd.tmpfiles.rules = [ "d /opt/aosp-clang 0755 krutonium users -" ];
 
       networking.firewall.interfaces.br0.allowedTCPPorts =
         lib.mkIf isRouter [ cfg.port cfg.stats.port ];
