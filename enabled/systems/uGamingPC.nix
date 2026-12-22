@@ -71,6 +71,7 @@
       ];
       kernelModulePackages = with config.boot.kernelPackages; [
         zenpower.out
+        ryzen-smu
       ];
       #kernelModulesBlacklist = [ ];
       kernelParams = [
