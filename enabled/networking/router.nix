@@ -23,6 +23,16 @@
       '';
 
       networking.nftables.enable = true;
+      networking.nftables.tables.block-quest = {
+        family = "inet";
+        content = ''
+          chain forward {
+            type filter hook forward priority filter; policy accept;
+            # Meta Quest 3: LAN only, no internet
+            ether saddr c0:dd:8a:43:98:db oifname "WAN" counter reject
+          }
+        '';
+      };
       networking.firewall = {
         checkReversePath = "loose";
         trustedInterfaces = [ "br0" ];
