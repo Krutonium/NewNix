@@ -14,7 +14,7 @@
       blog
       #clamav
       ddns
-      distcc-helper
+      #distcc-helper
       rtorrent
       forgejo
       nextcloud

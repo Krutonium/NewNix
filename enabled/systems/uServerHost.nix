@@ -12,7 +12,7 @@
       avahi
       boot
       common
-      distcc-helper
+      #distcc-helper
       krutonium
       sops
       ssh

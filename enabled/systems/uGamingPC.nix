@@ -11,7 +11,7 @@
       avahi
       boot
       common
-      distcc-helper
+      #distcc-helper
       #clamav
       kde
       #gnome
