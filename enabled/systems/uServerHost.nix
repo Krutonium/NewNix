@@ -25,6 +25,7 @@
       llama-cpp
       attic
       satisfactory
+      hytale
       zswap
       overte-server
       #obs-relay
@@ -67,6 +68,16 @@
         address = "10.0.0.3";
         port = 8000;
         reliablePort = 8888;
+      };
+      services.hytale = {
+        enable = true;
+        dataDir = "/servers/Hytale";
+        user = "minecraft";
+        group = "minecraft";
+        javaPackage = pkgs.jdk25;
+        jvmOpts = [ "-Xmx8G" ];
+        port = 5520;
+        openFirewall = true;
       };
       # The palworld user is only created while the service is enabled, so
       # only declare the secret (and point the service at it) in that case.

@@ -38,6 +38,7 @@
       minecraftPortForwards
       minecraftServerData
       palworld
+      hytale
       fileHosting
       userIds
       #simpleCpuGovernor
@@ -219,6 +220,14 @@
           enable = true;
           destAddr = "10.0.0.3";
         };
+      };
+      services.hytale = {
+        enable = false; # server runs on uServerHost, not here
+        portForward = {
+          enable = true;
+          destAddr = "10.0.0.3";
+        };
+        port = 5520;
       };
       services.beesd.filesystems.root = {
         spec = "UUID=${lib.removePrefix "/dev/disk/by-uuid/" btrfsUUID}";
