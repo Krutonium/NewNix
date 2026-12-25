@@ -1,0 +1,26 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: tack-stylix reproduction <nobody@example.com>
+Date: Fri, 25 Dec 2026 00:00:00 +0000
+Subject: [PATCH] declare nixpkgs input
+
+base16.nix's outputs requires `nixpkgs`, but it isn't declared in `inputs`.
+Stylix injects it via `inputs.base16.inputs.nixpkgs.follows = "nixpkgs"`,
+which resolvers that only pass declared inputs to `outputs` (like tack) miss.
+Declaring the input makes the dependency explicit; downstream follows still
+override it.
+---
+diff --git a/flake.nix b/flake.nix
+--- a/flake.nix
++++ b/flake.nix
+@@ -3,6 +3,9 @@
+   description = "Nix utility functions to configure base16 themes";
+ 
+   inputs = {
++    nixpkgs = {
++      url = "github:NixOS/nixpkgs";
++    };
+     fromYaml = {
+       url = "github:SenchoPens/fromYaml";
+       flake = false;
+-- 
+2.0

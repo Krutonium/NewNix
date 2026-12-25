@@ -16,6 +16,7 @@ pr = "https://github.com/NixOS/nixpkgs/pull/{path}"
 # opt out per-input with exclude_follow
 [all_follow]
 nixpkgs = "nixpkgs"
+base16 = "base16"
 flake-parts = ["flake-parts"]
 flake-utils = ["utils"]   # nvidia-patch calls it `utils`
 # nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
@@ -112,3 +113,7 @@ group = "Hardware"
 [inputs.bcachefs]
 url = "gh:NixOS/nixpkgs/pull/601905/head"
 group = "Hardware"
+
+[inputs.base16]
+url = "gh:SenchoPens/base16.nix"
+patches = ["patches/base16/base16-nixpkgs.patch"]

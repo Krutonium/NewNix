@@ -2,6 +2,7 @@
   "$declared": {
     "InternetRadio2Computercraft": "github:Krutonium/InternetRadio2Computercraft",
     "ada305": "github:Krutonium/ADA-305",
+    "base16": "github:SenchoPens/base16.nix",
     "bcachefs": "github:NixOS/nixpkgs/pull/601905/head",
     "flake-parts": "github:hercules-ci/flake-parts",
     "flake-utils": "github:numtide/flake-utils",
@@ -39,6 +40,28 @@
     "rev": "bb9efaec28074cfc91ea5769bbbff11262caa18a",
     "narHash": "sha256-H8jf4Kcxzbvf1H0nwKsHL+cx0xXgSYRvD2oHsa15yb4=",
     "lastModified": 1793753801
+  },
+  "base16": {
+    "type": "github",
+    "owner": "SenchoPens",
+    "repo": "base16.nix",
+    "rev": "6f25db30fd031b5e4abc4731d538e76c2e268b4e",
+    "narHash": "sha256-qIsgj5RJTE4zb3TEvX2hYAOowtt4K7ZXYz/4dQiNXIw=",
+    "lastModified": 1792239470,
+    "public": true,
+    "patched": {
+      "path": "/nix/store/lpirbccc31kj99qck5r2w08pn4hjdz89-source",
+      "narHash": "sha256-v4HcaqVi6wxZm4y86xH9ZU0EOOj2c0AQTas57AfB3M0=",
+      "lastModified": 1792239470,
+      "patches": [
+        {
+          "source": "patches/base16/base16-nixpkgs.patch",
+          "file": "patches/base16/base16-nixpkgs.patch",
+          "sha256": "e49c23a8bb77483fba85b89ff44cea6016fe2526870e2d7734647c541f248c21"
+        }
+      ],
+      "diff": "2e453fc5f6926b28a4ce190237b76bb4ee298be7cd0fd1bc4ea2de26b920a0b9"
+    }
   },
   "bcachefs": {
     "type": "github",
