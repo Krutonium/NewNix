@@ -37,8 +37,7 @@ flake-utils = ["utils"]   # nvidia-patch calls it `utils`
 url = "gh:NixOS/nixpkgs/nixos-26.11"
 group = "Nix"
 patches = [
-  "pr:588459",
-  "pr:607236"
+  "pr:588459"
 ]
 [inputs.multiverse]
 url = "gh:fzakaria/nixpkgs-multiverse"

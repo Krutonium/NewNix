@@ -71,7 +71,7 @@
           pkgs.shipwright
           pkgs._2ship2harkinian
           pkgs.appimage-run
-          mv.tip.openrct2
+          pkgs.openrct2
           pkgs.prismlauncher
           pkgs.steam-run
           mv.tip.sgdboop
