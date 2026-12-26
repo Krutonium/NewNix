@@ -153,8 +153,8 @@
     "narHash": "sha256-87L3IbZXHiTMm++tTFFuX8MmiGxnsxYRj16TOZ4z6iw=",
     "lastModified": 1797992934,
     "patched": {
-      "path": "/nix/store/46ycdvbicvnarl3ls9i86bba1s7bfqw0-source",
-      "narHash": "sha256-mouqDZ+tQ41u4c1mpJzI4QA+tsA9oT+lp6dResQB8UI=",
+      "path": "/nix/store/nk24m1ipndkh8j4c50gdxwwhh6ycfiyp-source",
+      "narHash": "sha256-S8INVXA75gNrjDa3NddmLVnoq19gi5PRp+WGmxW7ePk=",
       "lastModified": 1797992934,
       "patches": [
         {
@@ -163,18 +163,25 @@
           "file": "patches/nixpkgs/pr-588459.patch",
           "sha256": "b1a78e8576f45f323dd2c03b28889c3a58e87890dbd34e0a93fd1eebc5d08266",
           "head": "e322e702bddf87be50b8a581f4340df015d6845e"
+        },
+        {
+          "source": "pr:607236",
+          "url": "https://github.com/NixOS/nixpkgs/pull/607236",
+          "file": "patches/nixpkgs/pr-607236.patch",
+          "sha256": "7157ccc141dbb7f483c8834b5e9746832b80b8e61934c6d8485554409542e95b",
+          "head": "58bb696fd723fa59d82e6522e8532e5b887a17a7"
         }
       ],
-      "diff": "fac99fe334a7f8b7867f565453c84c6069502d98db89d5aed687dbbe8e8baccd"
+      "diff": "41d80dab395e99e25d8f954f616f6cb53aaf46eb997b7122a2aeb80c1acfdf00"
     }
   },
   "nur": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "ddba542870b23e6b030938830a7413160e841330",
-    "narHash": "sha256-vV9WlFIabtCwX9G9D0h7MC9/uuhj14ly9WsLBeE7o3E=",
-    "lastModified": 1798274559,
+    "rev": "ae8cccffdce2c07e098043fecc2230ac928d6d8a",
+    "narHash": "sha256-BMxmRH1EEjTitDWGdAW9yqLsjkFbxHkKYkDZ6Rq2jf4=",
+    "lastModified": 1798277179,
     "public": true
   },
   "nvidia-patch": {
