@@ -172,9 +172,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "6a607f3999f59c69bafa096be2ea1749c283af5c",
-    "narHash": "sha256-JPQTk7K3CkyiaPL/4GvzAKOk4mAMhFHOhgmiwyXAc5s=",
-    "lastModified": 1798229160,
+    "rev": "4744e32be75ec467c192318135a4ed8f14e8a7d6",
+    "narHash": "sha256-b1MDjzNEXHKNo0rDyek1dDjZVU2VoPSQhBvdbjv3K54=",
+    "lastModified": 1798273646,
     "public": true
   },
   "nvidia-patch": {
