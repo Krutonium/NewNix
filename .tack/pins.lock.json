@@ -172,9 +172,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "ae8cccffdce2c07e098043fecc2230ac928d6d8a",
-    "narHash": "sha256-BMxmRH1EEjTitDWGdAW9yqLsjkFbxHkKYkDZ6Rq2jf4=",
-    "lastModified": 1798277179,
+    "rev": "b9f3a08b3f657950e43719461724885e62c7d8d2",
+    "narHash": "sha256-SmWsjIw5X8bIuCO4aDBY2Rrjbum2RfYK7Tx3xJTszzA=",
+    "lastModified": 1798347578,
     "public": true
   },
   "nvidia-patch": {
@@ -222,9 +222,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "stylix",
-    "rev": "e481a31c2b1ce7206535213b4891647f9ee8fdbd",
-    "narHash": "sha256-YMMuLY44dFk0d58FZ21oJWSL85omsyTzpogMYmHPD6M=",
-    "lastModified": 1798165824,
+    "rev": "7ccb2c037ad09d7e4e9ea4a6c3550409c907786e",
+    "narHash": "sha256-B/zdPCM2um8Dz89dcQKGjU+eHEiRt30euz1uaW+S+xw=",
+    "lastModified": 1798309937,
     "public": true
   },
   "tack": {
@@ -248,9 +248,9 @@
     "type": "github",
     "owner": "yapfast",
     "repo": "yapfast",
-    "rev": "0cf070f2544b66077e8a0701c7931bc2ffd38f0d",
-    "narHash": "sha256-FLtHaIDaZzZe1ZLr7hPnKdh6XxyQ+HPWqQ5wNesXx64=",
-    "lastModified": 1798091244,
+    "rev": "d984af7c09008059080d7362b89fb5b32610166b",
+    "narHash": "sha256-sAvh+dkrQQAXh0MYhsz/xctL3iMS1jdQY4Aa9YzxQNU=",
+    "lastModified": 1798313371,
     "public": true
   }
 }
