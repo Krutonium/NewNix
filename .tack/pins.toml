@@ -115,6 +115,7 @@ group = "Hardware"
 url = "gh:NixOS/nixpkgs/pull/601905/head"
 group = "Hardware"
 
+# TODO: Remove when either https://github.com/manic-systems/tack/issues/268 or https://github.com/SenchoPens/base16.nix/pull/28
 [inputs.base16]
 url = "gh:SenchoPens/base16.nix"
 patches = ["patches/base16/base16-nixpkgs.patch"]
