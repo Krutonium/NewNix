@@ -31,8 +31,8 @@
 
           #ui-config = builtins.toJSON { enableMcp = true; };
 
-          n-gpu-layers = 99;
-          n-cpu-moe = 32;
+#          n-gpu-layers = 99;
+#          n-cpu-moe = 32;
           ctx-size = 65536;
           cache-type-k = "q8_0";
           cache-type-v = "q8_0";
