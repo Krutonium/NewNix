@@ -78,7 +78,8 @@
           rutorrent
           xdg
           editors
-          labwc
+          #labwc
+          aider
         ];
       };
       systemd.services.copySshKeysForRoot = {
