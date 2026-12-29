@@ -79,7 +79,7 @@
           xdg
           editors
           #labwc
-          aider
+          #aider
         ];
       };
       systemd.services.copySshKeysForRoot = {
