@@ -3,8 +3,9 @@
     cudaPackages = final.cudaPackages_12;
   };
   flake.nixosModules.llama-cpp =
-    { pkgs, ... }:
+    { pkgs, config, lib, mv, ... }:
     let
+      useCuda = config.networking.hostName == "uServerHost";
       mvCuda = inputs.multiverse.lib.mkMultiverse {
         inherit (pkgs.stdenv.hostPlatform) system;
         config = {
@@ -19,13 +20,13 @@
       networking.firewall.allowedTCPPorts = [ 8070 ];
       services.llama-cpp = {
         enable = true;
-        package = mvCuda.tip.llama-cpp;
+        package = if useCuda then mvCuda.tip.llama-cpp else mv.tip.llama-cpp;
         settings = {
           host = "0.0.0.0";
           port = 8070;
           #model = "/var/lib/llama-models/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf";
-          model = "/var/lib/llama-models/Qwen4-35B-A3B-abliterated-GGUF/Qwen4-35B-A3B-abliterated-Mix-33G.gguf";
-          mmproj = "/var/lib/llama-models/UD-IQ4_XS/mmproj-F16.gguf";
+          model = "/var/lib/llama-models/Qwen4-35B-A3B-abliterated-Mix-33G.gguf";
+          mmproj = "/var/lib/llama-models/mmproj-F16.gguf";
           no-mmproj-offload = true;
 
           #ui-config = builtins.toJSON { enableMcp = true; };
@@ -51,6 +52,7 @@
       systemd.services.llama-cpp.serviceConfig = {
         Nice = 10;
         CPUWeight = 20;
+      } // lib.optionalAttrs useCuda {
         Environment = "GGML_CUDA_PDL=0";
       };
     };
