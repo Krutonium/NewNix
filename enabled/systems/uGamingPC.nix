@@ -38,6 +38,7 @@
       v4l2loopback
       wol-target
       monitor-edids
+      llama-cpp
     ];
   };
 

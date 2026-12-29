@@ -3,14 +3,14 @@
     cudaPackages = final.cudaPackages_12;
   };
   flake.nixosModules.llama-cpp =
-    { pkgs, config, lib, mv, ... }:
+    { pkgs, config, lib, ... }:
     let
-      useCuda = config.networking.hostName == "uServerHost";
       mvCuda = inputs.multiverse.lib.mkMultiverse {
         inherit (pkgs.stdenv.hostPlatform) system;
         config = {
           allowUnfree = true;
           cudaSupport = true;
+        } // lib.optionalAttrs (config.networking.hostName == "uServerHost") {
           cudaCapabilities = [ "6.1" ];
         };
         overlays = [ self.overlays.cuda12 ];
@@ -20,7 +20,7 @@
       networking.firewall.allowedTCPPorts = [ 8070 ];
       services.llama-cpp = {
         enable = true;
-        package = if useCuda then mvCuda.tip.llama-cpp else mv.tip.llama-cpp;
+        package = mvCuda.tip.llama-cpp;
         settings = {
           host = "0.0.0.0";
           port = 8070;
@@ -52,7 +52,6 @@
       systemd.services.llama-cpp.serviceConfig = {
         Nice = 10;
         CPUWeight = 20;
-      } // lib.optionalAttrs useCuda {
         Environment = "GGML_CUDA_PDL=0";
       };
     };
