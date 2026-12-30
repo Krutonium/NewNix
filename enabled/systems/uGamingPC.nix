@@ -199,7 +199,7 @@
         hybrid-sleep.enable = false;
       };
       services = {
-        #xserver.videoDrivers = [ "nvidia" ];
+        xserver.videoDrivers = [ "nvidia" ];
         g600-key-remap.enable = true;
         wolTarget = {
           enable = true;
