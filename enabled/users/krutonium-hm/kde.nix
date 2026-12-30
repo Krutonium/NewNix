@@ -110,6 +110,7 @@
 
         home.packages = [
           pkgs.kdePackages.yakuake
+          pkgs.kdePackages.kdeconnect-kde
           pkgs.nixos-icons # Provides the nix-snowflake launcher icon
         ];
 
