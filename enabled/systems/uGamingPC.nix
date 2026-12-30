@@ -214,26 +214,26 @@
         };
       };
       hardware = {
-        nvdriver = {
-          enable = true;
-          userspace = {
-            provider = "nvidia";
-            package = driver;
-          };
-        };
-        firmware = [ driver.firmware ];
+        #        nvdriver = {
+        #          enable = true;
+        #          userspace = {
+        #            provider = "nvidia";
+        #            package = driver;
+        #          };
+        #        };
+        #        firmware = [ driver.firmware ];
 
         gpuUnlock = {
           enable = false;
         };
         graphics.enable = true;
         cpu.amd.updateMicrocode = true;
-        #        nvidia = {
-        #          package = pkgs.nvidia-patch.auto-patch (config.boot.kernelPackages.nvidiaPackages.latest);
-        #          open = true;
-        #          nvidiaSettings = false;
-        #          modesetting.enable = true;
-        #        };
+        nvidia = {
+          package = pkgs.nvidia-patch.auto-patch (config.boot.kernelPackages.nvidiaPackages.latest);
+          open = true;
+          nvidiaSettings = false;
+          modesetting.enable = true;
+        };
       };
       nix = {
         distributedBuilds = false;
