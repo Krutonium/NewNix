@@ -110,9 +110,14 @@
 
         home.packages = [
           pkgs.kdePackages.yakuake
-          pkgs.kdePackages.kdeconnect-kde
           pkgs.nixos-icons # Provides the nix-snowflake launcher icon
         ];
+        services = {
+          kdeconnect = {
+            enable = true;
+            indicator = true;
+          };
+        };
 
         # Apply the launcher icon and pinned apps once Plasma is running.
         systemd.user.services.plasma-panel-setup = {
