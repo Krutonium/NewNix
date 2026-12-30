@@ -108,9 +108,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "c122f642a321c80f75ddc9d0748c347c5c77b03c",
-    "narHash": "sha256-j0uGuRRORJIchOcBw1/06AR+0T2idoqSL1+RKg534Ok=",
-    "lastModified": 1798379587,
+    "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
+    "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
+    "lastModified": 1798557078,
     "public": true
   },
   "hytale-launcher-nix": {
@@ -133,9 +133,9 @@
     "type": "github",
     "owner": "fzakaria",
     "repo": "nixpkgs-multiverse",
-    "rev": "2bd9bf89689aecde5c6328ac3207b4793fab4456",
-    "narHash": "sha256-XIKXzb/3NiPB8zFHC1dgMdKl5fNAZQrJtKuLediM8B4=",
-    "lastModified": 1798483163,
+    "rev": "366dc24e3073d03ef69a594364388fb6a9926081",
+    "narHash": "sha256-w2Cmt9H1tY83lGlD4d3IZ0h84MUaH5ikEtYpCYAc+uM=",
+    "lastModified": 1798570707,
     "public": true
   },
   "nix-index-database": {
@@ -174,9 +174,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "981c8a72280176326f696b3f6fb074ea8a24eca2",
-    "narHash": "sha256-qSAJgzquwm6LEl97lTvakwQi/7vE60XZ6AQF89VTDXM=",
-    "lastModified": 1798519884,
+    "rev": "5a511256b32bfbace9720607ebe29c8ef676d22e",
+    "narHash": "sha256-L/NAVPKuNSQu7IaXkISei0nfyclaaOcaDX76GqZdRXY=",
+    "lastModified": 1798605320,
     "public": true
   },
   "nvidia-patch": {
@@ -199,9 +199,9 @@
     "type": "github",
     "owner": "DanielTallon",
     "repo": "nix-packages",
-    "rev": "c9b1c03267f810dcb741ee6073321175a6b5ff12",
-    "narHash": "sha256-UCBnim9LWrlCxOAJoePT5qE2cmCZ4CY7raHnwaK2LCk=",
-    "lastModified": 1798480245,
+    "rev": "1f3786a17ae82dea62a8c681d78066566dfc0632",
+    "narHash": "sha256-TKMuoCo7KUpDYHFR4Pt2NYpcPOC6FTwygqxQXxgi3lo=",
+    "lastModified": 1798589438,
     "public": true
   },
   "simple-cpu-governor": {
@@ -250,9 +250,9 @@
     "type": "github",
     "owner": "yapfast",
     "repo": "yapfast",
-    "rev": "026a5f14f3f0c3f27d6821334dee7c168f343a5d",
-    "narHash": "sha256-O8C8dEPgD/CTQjhKjDs101LE5viUTISIXYnNrT+ee8A=",
-    "lastModified": 1798420619,
+    "rev": "ef3325fe20975cbcee3571241c31589a2e4244ab",
+    "narHash": "sha256-qp4LUP9ZY8i5EXLIkOzW7NEP/ifm+MCqJLzO8JVD/H0=",
+    "lastModified": 1798604338,
     "public": true
   }
 }
