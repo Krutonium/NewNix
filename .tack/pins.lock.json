@@ -92,9 +92,10 @@
     "type": "github",
     "owner": "Krutonium",
     "repo": "G600-key-remap-daemon",
-    "rev": "1ef310c02b0a7c89cd2535ed900a90aecaea2b69",
-    "narHash": "sha256-e8JCIcdyB5oZ7ZORRmKg6dyz+u4jW8MKxAqa+YuX8E4=",
-    "lastModified": 1796931256
+    "rev": "bedb3f6d779405a5f828b7f9e7051020e91cc449",
+    "narHash": "sha256-PBVmk4Sf/VHZubfjFXngfkB/ZLhR7pCKftm8lJwZqBY=",
+    "lastModified": 1798611832,
+    "public": true
   },
   "gpu-unlock": {
     "type": "github",
