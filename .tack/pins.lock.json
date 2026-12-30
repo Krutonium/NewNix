@@ -151,13 +151,13 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
-    "narHash": "sha256-QrYslaqZivGIsnmrhSal4Jb/S4zR0DQvNH4F2uDWxG0=",
-    "lastModified": 1798433153,
+    "rev": "2b3e32f383b898dd2d63f0133062d3f176925674",
+    "narHash": "sha256-AV/dLwfn0HGrHFC0+CuFF8jTvdygZOooMIMN8dcycwc=",
+    "lastModified": 1798525466,
     "patched": {
-      "path": "/nix/store/1dcjkv4vcph9m6byxgmqk32x282bks7s-source",
-      "narHash": "sha256-nJDD/Wf0vGNqSD76BN4vuCRmUPCYqy8tJmNEFQkd5as=",
-      "lastModified": 1798433153,
+      "path": "/nix/store/39i43cpiwahay5x3b6ykx8d8rg4vgfc0-source",
+      "narHash": "sha256-TfrSOfeqLNyM61Cy5mn2dCq10Ji/og+LqWxaOqg8kKs=",
+      "lastModified": 1798525466,
       "patches": [
         {
           "source": "pr:588459",
@@ -174,9 +174,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nur",
-    "rev": "5a511256b32bfbace9720607ebe29c8ef676d22e",
-    "narHash": "sha256-L/NAVPKuNSQu7IaXkISei0nfyclaaOcaDX76GqZdRXY=",
-    "lastModified": 1798605320,
+    "rev": "9c58d3618e47a5bc418c276a6858b7cb395dfb9a",
+    "narHash": "sha256-qgs/Glf8MoBSbEfqikVqSEFbM/wROhM7pQdiN7eJl+Q=",
+    "lastModified": 1798610995,
     "public": true
   },
   "nvidia-patch": {
@@ -191,9 +191,9 @@
     "type": "git",
     "url": "https://git.krutonium.ca/Krutonium/nvidia-rs-flake.git",
     "ref": "HEAD",
-    "rev": "67790e0ba9ff3702dceccb311cd6e30ef2e74b6a",
-    "narHash": "sha256-SW8rUBrxiwPHjQFHxAOIaqTDXHvPqeBOLu/406pn/+0=",
-    "lastModified": 1797729087
+    "rev": "7eaf2942b3095ed0cb70098f30be3700f7129c37",
+    "narHash": "sha256-aXTei87JOPTFMU2uimieET3goVEdAgDvOJ+A+kDUL8k=",
+    "lastModified": 1798611381
   },
   "plymouth-nixos-chase": {
     "type": "github",
@@ -250,9 +250,9 @@
     "type": "github",
     "owner": "yapfast",
     "repo": "yapfast",
-    "rev": "ef3325fe20975cbcee3571241c31589a2e4244ab",
-    "narHash": "sha256-qp4LUP9ZY8i5EXLIkOzW7NEP/ifm+MCqJLzO8JVD/H0=",
-    "lastModified": 1798604338,
+    "rev": "fdb8d756f6c29da6d6ff6fbf7f720814ae1667a2",
+    "narHash": "sha256-MbfutfO6aMiepzPbaeID6DFBa4Ind8XzhWwM/wdbn7g=",
+    "lastModified": 1798610075,
     "public": true
   }
 }
