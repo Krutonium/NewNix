@@ -127,13 +127,6 @@
           }).bcachefs-tools;
       };
       virtualisation.libvirtd.enable = true;
-      swapDevices = [
-        {
-          device = "/swap";
-          priority = 1;
-          size = 32768;
-        }
-      ];
       fileSystems = {
         "/" = {
           device = "/dev/disk/by-uuid/9ade4de4-cf0f-4852-8855-827d6034aa3a";
@@ -207,6 +200,7 @@
           enable = true;
           interface = "eno1";
         };
+        swapspace.enable = true;
         udev.packages = udevPackages;
         hardware.openrgb = {
           enable = true;
