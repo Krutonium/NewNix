@@ -80,7 +80,7 @@
         "nvidia-drm.modeset=1"
         "nvidia-drm.fbdev=1"
         #"nvidia.NVreg_DynamicPowerManagement=0x00"
-        "iomem=relaxed"
+        #"iomem=relaxed"
         "mitigations=off"
         "acpi_enforce_resources=lax"
         "drm_kms_helper.poll=0" # Fix Monitors Turning themselves back on constantly
