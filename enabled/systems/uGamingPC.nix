@@ -79,7 +79,7 @@
         "nvidia.NVreg_EnableResizableBar=1"
         "nvidia-drm.modeset=1"
         "nvidia-drm.fbdev=1"
-        "nvidia.NVreg_DynamicPowerManagement=0x00"
+        #"nvidia.NVreg_DynamicPowerManagement=0x00"
         "iomem=relaxed"
         "mitigations=off"
         "acpi_enforce_resources=lax"
