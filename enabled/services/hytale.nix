@@ -98,7 +98,7 @@
             wantedBy = [ "multi-user.target" ];
             after = [ "network-online.target" ];
             wants = [ "network-online.target" ];
-            requires = [ "proper-wait-online.service" ];
+            #requires = [ "proper-wait-online.service" ];
 
             path = [
               pkgs.bash
